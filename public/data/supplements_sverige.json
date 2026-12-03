@@ -2315,501 +2315,6 @@
           [
             [
               [
-                13.71527778,
-                64.02944444
-              ],
-              [
-                13.87805556,
-                64.00444444
-              ],
-              [
-                13.82416667,
-                63.95694444
-              ],
-              [
-                13.64138889,
-                63.87
-              ],
-              [
-                13.39416667,
-                63.91888889
-              ],
-              [
-                13.46416667,
-                63.99138889
-              ],
-              [
-                13.71527778,
-                64.02944444
-              ]
-            ]
-          ]
-        ]
-      },
-      "geometry_name": "the_geom",
-      "properties": {
-        "NAME": "HOTAGEN UAS",
-        "ID": "ESD877_1",
-        "DESIG": "ESD877",
-        "LOWER": "SFC",
-        "UPPER": "4600",
-        "FROM": "2026-07-23T00:00Z",
-        "TO": "2026-11-30T23:59Z",
-        "SCHEDULE": "23 JUL – 30 NOV 2026",
-        "COM_SE": "Tillfälliga farliga områden ESD877 Hotagen Uas, ESD878 Kallsjön West Uas, ESD879 Kallsjön North Uas och ESD880 Kallsjön South Uas upprättas för UAS som flyger utom synhåll (BVLOS) med särskilda villkor.",
-        "COM_EN": "Temporary danger areas ESD877 Hotagen Uas, ESD878 Kallsjön West Uas, ESD879 Kallsjön North Uas and ESD880 Kallsjön South Uas established for UAS flying beyond visual line of sight (BVLOS) with special permission.",
-        "URL": "https://aro.lfv.se/content/eaip/AIRAC%20AIP%20AMDT%207-2026_2026_11_26/eSUP/AIP%20SUP%20198-2026_2026_10_15/ES-SUP-en-GB.html",
-        "COORD": "",
-        "LOW_UOM": "",
-        "UP_UOM": "ft AMSL",
-        "name": "HOTAGEN UAS",
-        "type": "REQ_AUTHORIZATION",
-        "reason": [
-          "OTHER"
-        ],
-        "comment": "Tillfälliga farliga områden ESD877 Hotagen Uas, ESD878 Kallsjön West Uas, ESD879 Kallsjön North Uas och ESD880 Kallsjön South Uas upprättas för UAS som flyger utom synhåll (BVLOS) med särskilda villkor.",
-        "validFrom": "2026-07-23T00:00Z",
-        "validTo": "2026-11-30T23:59Z",
-        "layer": {
-          "lower": "SFC",
-          "upper": "4600",
-          "uom": "ft AMSL",
-          "lowerReference": "AGL",
-          "upperReference": "AMSL"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "SUP.27",
-      "geometry": {
-        "type": "MultiPolygon",
-        "coordinates": [
-          [
-            [
-              [
-                12.79138889,
-                63.68
-              ],
-              [
-                12.89333333,
-                63.66777778
-              ],
-              [
-                12.9,
-                63.64722222
-              ],
-              [
-                12.89111111,
-                63.62111111
-              ],
-              [
-                12.83388889,
-                63.62583333
-              ],
-              [
-                12.81027778,
-                63.64888889
-              ],
-              [
-                12.73083333,
-                63.6575
-              ],
-              [
-                12.79138889,
-                63.68
-              ]
-            ]
-          ]
-        ]
-      },
-      "geometry_name": "the_geom",
-      "properties": {
-        "NAME": "KALLSJÖN WEST UAS",
-        "ID": "ESD878_1",
-        "DESIG": "ESD878",
-        "LOWER": "SFC",
-        "UPPER": "3100",
-        "FROM": "2026-07-23T00:00Z",
-        "TO": "2026-11-30T23:59Z",
-        "SCHEDULE": "23 JUL – 30 NOV 2026",
-        "COM_SE": "Tillfälliga farliga områden ESD877 Hotagen Uas, ESD878 Kallsjön West Uas, ESD879 Kallsjön North Uas och ESD880 Kallsjön South Uas upprättas för UAS som flyger utom synhåll (BVLOS) med särskilda villkor.",
-        "COM_EN": "Temporary danger areas ESD877 Hotagen Uas, ESD878 Kallsjön West Uas, ESD879 Kallsjön North Uas and ESD880 Kallsjön South Uas established for UAS flying beyond visual line of sight (BVLOS) with special permission.",
-        "URL": "https://aro.lfv.se/content/eaip/AIRAC%20AIP%20AMDT%207-2026_2026_11_26/eSUP/AIP%20SUP%20198-2026_2026_10_15/ES-SUP-en-GB.html",
-        "COORD": "",
-        "LOW_UOM": "",
-        "UP_UOM": "ft AMSL",
-        "name": "KALLSJÖN WEST UAS",
-        "type": "REQ_AUTHORIZATION",
-        "reason": [
-          "OTHER"
-        ],
-        "comment": "Tillfälliga farliga områden ESD877 Hotagen Uas, ESD878 Kallsjön West Uas, ESD879 Kallsjön North Uas och ESD880 Kallsjön South Uas upprättas för UAS som flyger utom synhåll (BVLOS) med särskilda villkor.",
-        "validFrom": "2026-07-23T00:00Z",
-        "validTo": "2026-11-30T23:59Z",
-        "layer": {
-          "lower": "SFC",
-          "upper": "3100",
-          "uom": "ft AMSL",
-          "lowerReference": "AGL",
-          "upperReference": "AMSL"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "SUP.28",
-      "geometry": {
-        "type": "MultiPolygon",
-        "coordinates": [
-          [
-            [
-              [
-                13.66722222,
-                63.71666667
-              ],
-              [
-                13.63027778,
-                63.59166667
-              ],
-              [
-                13.46472222,
-                63.54277778
-              ],
-              [
-                13.25805556,
-                63.65638889
-              ],
-              [
-                13.30138889,
-                63.69944444
-              ],
-              [
-                13.66722222,
-                63.71666667
-              ]
-            ]
-          ]
-        ]
-      },
-      "geometry_name": "the_geom",
-      "properties": {
-        "NAME": "KALLSJÖN NORTH UAS",
-        "ID": "ESD879_1",
-        "DESIG": "ESD879",
-        "LOWER": "SFC",
-        "UPPER": "2800",
-        "FROM": "2026-07-23T00:00Z",
-        "TO": "2026-11-30T23:59Z",
-        "SCHEDULE": "23 JUL – 30 NOV 2026",
-        "COM_SE": "Tillfälliga farliga områden ESD877 Hotagen Uas, ESD878 Kallsjön West Uas, ESD879 Kallsjön North Uas och ESD880 Kallsjön South Uas upprättas för UAS som flyger utom synhåll (BVLOS) med särskilda villkor.",
-        "COM_EN": "Temporary danger areas ESD877 Hotagen Uas, ESD878 Kallsjön West Uas, ESD879 Kallsjön North Uas and ESD880 Kallsjön South Uas established for UAS flying beyond visual line of sight (BVLOS) with special permission.",
-        "URL": "https://aro.lfv.se/content/eaip/AIRAC%20AIP%20AMDT%207-2026_2026_11_26/eSUP/AIP%20SUP%20198-2026_2026_10_15/ES-SUP-en-GB.html",
-        "COORD": "",
-        "LOW_UOM": "",
-        "UP_UOM": "ft AMSL",
-        "name": "KALLSJÖN NORTH UAS",
-        "type": "REQ_AUTHORIZATION",
-        "reason": [
-          "OTHER"
-        ],
-        "comment": "Tillfälliga farliga områden ESD877 Hotagen Uas, ESD878 Kallsjön West Uas, ESD879 Kallsjön North Uas och ESD880 Kallsjön South Uas upprättas för UAS som flyger utom synhåll (BVLOS) med särskilda villkor.",
-        "validFrom": "2026-07-23T00:00Z",
-        "validTo": "2026-11-30T23:59Z",
-        "layer": {
-          "lower": "SFC",
-          "upper": "2800",
-          "uom": "ft AMSL",
-          "lowerReference": "AGL",
-          "upperReference": "AMSL"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "SUP.29",
-      "geometry": {
-        "type": "MultiPolygon",
-        "coordinates": [
-          [
-            [
-              [
-                13.39611111,
-                63.48416667
-              ],
-              [
-                13.5575,
-                63.48472222
-              ],
-              [
-                13.57527778,
-                63.41694444
-              ],
-              [
-                13.4,
-                63.41583333
-              ],
-              [
-                13.39611111,
-                63.48416667
-              ]
-            ]
-          ]
-        ]
-      },
-      "geometry_name": "the_geom",
-      "properties": {
-        "NAME": "KALLSJÖN SOUTH UAS",
-        "ID": "ESD880_1",
-        "DESIG": "ESD880",
-        "LOWER": "SFC",
-        "UPPER": "2600",
-        "FROM": "2026-07-23T00:00Z",
-        "TO": "2026-11-30T23:59Z",
-        "SCHEDULE": "23 JUL – 30 NOV 2026",
-        "COM_SE": "Tillfälliga farliga områden ESD877 Hotagen Uas, ESD878 Kallsjön West Uas, ESD879 Kallsjön North Uas och ESD880 Kallsjön South Uas upprättas för UAS som flyger utom synhåll (BVLOS) med särskilda villkor.",
-        "COM_EN": "Temporary danger areas ESD877 Hotagen Uas, ESD878 Kallsjön West Uas, ESD879 Kallsjön North Uas and ESD880 Kallsjön South Uas established for UAS flying beyond visual line of sight (BVLOS) with special permission.",
-        "URL": "https://aro.lfv.se/content/eaip/AIRAC%20AIP%20AMDT%207-2026_2026_11_26/eSUP/AIP%20SUP%20198-2026_2026_10_15/ES-SUP-en-GB.html",
-        "COORD": "",
-        "LOW_UOM": "",
-        "UP_UOM": "ft AMSL",
-        "name": "KALLSJÖN SOUTH UAS",
-        "type": "REQ_AUTHORIZATION",
-        "reason": [
-          "OTHER"
-        ],
-        "comment": "Tillfälliga farliga områden ESD877 Hotagen Uas, ESD878 Kallsjön West Uas, ESD879 Kallsjön North Uas och ESD880 Kallsjön South Uas upprättas för UAS som flyger utom synhåll (BVLOS) med särskilda villkor.",
-        "validFrom": "2026-07-23T00:00Z",
-        "validTo": "2026-11-30T23:59Z",
-        "layer": {
-          "lower": "SFC",
-          "upper": "2600",
-          "uom": "ft AMSL",
-          "lowerReference": "AGL",
-          "upperReference": "AMSL"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "SUP.30",
-      "geometry": {
-        "type": "MultiPolygon",
-        "coordinates": [
-          [
-            [
-              [
-                18.91361111,
-                65.985
-              ],
-              [
-                19.21222222,
-                65.93777778
-              ],
-              [
-                19.135,
-                65.81305556
-              ],
-              [
-                18.90305556,
-                65.81888889
-              ],
-              [
-                18.78138889,
-                65.86944444
-              ],
-              [
-                18.91361111,
-                65.985
-              ]
-            ]
-          ]
-        ]
-      },
-      "geometry_name": "the_geom",
-      "properties": {
-        "NAME": "MOSKOSEL SUDDESJAUR",
-        "ID": "ESD850_1",
-        "DESIG": "ESD850",
-        "LOWER": "SFC",
-        "UPPER": "2200",
-        "FROM": "2026-06-22T00:00Z",
-        "TO": "2026-11-30T23:59Z",
-        "SCHEDULE": "22 JUN – 30 NOV, H24",
-        "COM_SE": "Tillfälliga farliga områden ESD850 Moskosel Suddesjaur, ESD851 Arvidsjaur Revensberg, ESD852 Storuman Renberg och ESD853 Sorsele Ardnasjavrrie upprättas för UAS som flyger utom synhåll (BVLOS) enligt särskilt tillstånd.",
-        "COM_EN": "Temporary danger areas ESD850 Moskosel Suddesjaur, ESD851 Arvidsjaur Revensberg, ESD852 Storuman Renberg and ESD853 Sorsele Ardnasjavrrie established for UAS flying beyond visual line of sight (BVLOS) according to special permission.",
-        "URL": "https://aro.lfv.se/content/eaip/AIRAC%20AIP%20AMDT%207-2026_2026_11_26/eSUP/AIP%20SUP%20202-2026_2026_10_15/ES-SUP-en-GB.html",
-        "COORD": "",
-        "LOW_UOM": "",
-        "UP_UOM": "ft AMSL",
-        "name": "MOSKOSEL SUDDESJAUR",
-        "type": "REQ_AUTHORIZATION",
-        "reason": [
-          "OTHER"
-        ],
-        "comment": "Tillfälliga farliga områden ESD850 Moskosel Suddesjaur, ESD851 Arvidsjaur Revensberg, ESD852 Storuman Renberg och ESD853 Sorsele Ardnasjavrrie upprättas för UAS som flyger utom synhåll (BVLOS) enligt särskilt tillstånd.",
-        "validFrom": "2026-06-22T00:00Z",
-        "validTo": "2026-11-30T23:59Z",
-        "layer": {
-          "lower": "SFC",
-          "upper": "2200",
-          "uom": "ft AMSL",
-          "lowerReference": "AGL",
-          "upperReference": "AMSL"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "SUP.31",
-      "geometry": {
-        "type": "MultiPolygon",
-        "coordinates": [
-          [
-            [
-              [
-                17.08888889,
-                65.30666667
-              ],
-              [
-                17.1925,
-                65.28722222
-              ],
-              [
-                17.18666667,
-                65.23527778
-              ],
-              [
-                17.02722222,
-                65.16416667
-              ],
-              [
-                16.78333333,
-                65.2375
-              ],
-              [
-                16.92277778,
-                65.2975
-              ],
-              [
-                17.08888889,
-                65.30666667
-              ]
-            ]
-          ]
-        ]
-      },
-      "geometry_name": "the_geom",
-      "properties": {
-        "NAME": "STORUMAN RENBERG",
-        "ID": "ESD852_1",
-        "DESIG": "ESD852",
-        "LOWER": "SFC",
-        "UPPER": "2300",
-        "FROM": "2026-06-22T00:00Z",
-        "TO": "2026-11-30T23:59Z",
-        "SCHEDULE": "22 JUN – 30 NOV, H24",
-        "COM_SE": "Tillfälliga farliga områden ESD850 Moskosel Suddesjaur, ESD851 Arvidsjaur Revensberg, ESD852 Storuman Renberg och ESD853 Sorsele Ardnasjavrrie upprättas för UAS som flyger utom synhåll (BVLOS) enligt särskilt tillstånd.",
-        "COM_EN": "Temporary danger areas ESD850 Moskosel Suddesjaur, ESD851 Arvidsjaur Revensberg, ESD852 Storuman Renberg and ESD853 Sorsele Ardnasjavrrie established for UAS flying beyond visual line of sight (BVLOS) according to special permission.\nInformation...",
-        "URL": "https://aro.lfv.se/content/eaip/AIRAC%20AIP%20AMDT%207-2026_2026_11_26/eSUP/AIP%20SUP%20202-2026_2026_10_15/ES-SUP-en-GB.html",
-        "COORD": "",
-        "LOW_UOM": "",
-        "UP_UOM": "ft AMSL",
-        "name": "STORUMAN RENBERG",
-        "type": "REQ_AUTHORIZATION",
-        "reason": [
-          "OTHER"
-        ],
-        "comment": "Tillfälliga farliga områden ESD850 Moskosel Suddesjaur, ESD851 Arvidsjaur Revensberg, ESD852 Storuman Renberg och ESD853 Sorsele Ardnasjavrrie upprättas för UAS som flyger utom synhåll (BVLOS) enligt särskilt tillstånd.",
-        "validFrom": "2026-06-22T00:00Z",
-        "validTo": "2026-11-30T23:59Z",
-        "layer": {
-          "lower": "SFC",
-          "upper": "2300",
-          "uom": "ft AMSL",
-          "lowerReference": "AGL",
-          "upperReference": "AMSL"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "SUP.32",
-      "geometry": {
-        "type": "MultiPolygon",
-        "coordinates": [
-          [
-            [
-              [
-                17.85305556,
-                65.72611111
-              ],
-              [
-                17.97611111,
-                65.69388889
-              ],
-              [
-                18.01194444,
-                65.65277778
-              ],
-              [
-                17.82666667,
-                65.54472222
-              ],
-              [
-                17.64166667,
-                65.59638889
-              ],
-              [
-                17.85305556,
-                65.72611111
-              ]
-            ]
-          ]
-        ]
-      },
-      "geometry_name": "the_geom",
-      "properties": {
-        "NAME": "SORSELE ARDNASJAVRRIE",
-        "ID": "ESD853_1",
-        "DESIG": "ESD853",
-        "LOWER": "SFC",
-        "UPPER": "2200",
-        "FROM": "2026-06-22T00:00Z",
-        "TO": "2026-11-30T23:59Z",
-        "SCHEDULE": "22 JUN – 30 NOV, H24",
-        "COM_SE": "Tillfälliga farliga områden ESD850 Moskosel Suddesjaur, ESD851 Arvidsjaur Revensberg, ESD852 Storuman Renberg och ESD853 Sorsele Ardnasjavrrie upprättas för UAS som flyger utom synhåll (BVLOS) enligt särskilt tillstånd.",
-        "COM_EN": "Temporary danger areas ESD850 Moskosel Suddesjaur, ESD851 Arvidsjaur Revensberg, ESD852 Storuman Renberg and ESD853 Sorsele Ardnasjavrrie established for UAS flying beyond visual line of sight (BVLOS) according to special permission.\nInformation...",
-        "URL": "https://aro.lfv.se/content/eaip/AIRAC%20AIP%20AMDT%207-2026_2026_11_26/eSUP/AIP%20SUP%20202-2026_2026_10_15/ES-SUP-en-GB.html",
-        "COORD": "",
-        "LOW_UOM": "",
-        "UP_UOM": "ft AMSL",
-        "name": "SORSELE ARDNASJAVRRIE",
-        "type": "REQ_AUTHORIZATION",
-        "reason": [
-          "OTHER"
-        ],
-        "comment": "Tillfälliga farliga områden ESD850 Moskosel Suddesjaur, ESD851 Arvidsjaur Revensberg, ESD852 Storuman Renberg och ESD853 Sorsele Ardnasjavrrie upprättas för UAS som flyger utom synhåll (BVLOS) enligt särskilt tillstånd.",
-        "validFrom": "2026-06-22T00:00Z",
-        "validTo": "2026-11-30T23:59Z",
-        "layer": {
-          "lower": "SFC",
-          "upper": "2200",
-          "uom": "ft AMSL",
-          "lowerReference": "AGL",
-          "upperReference": "AMSL"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "SUP.33",
-      "geometry": {
-        "type": "MultiPolygon",
-        "coordinates": [
-          [
-            [
-              [
                 12.24833333,
                 59.17
               ],
@@ -2880,2397 +2385,7 @@
     },
     {
       "type": "Feature",
-      "id": "SUP.34",
-      "geometry": {
-        "type": "MultiPolygon",
-        "coordinates": [
-          [
-            [
-              [
-                14.00361111,
-                55.45805556
-              ],
-              [
-                14.15527778,
-                55.44916667
-              ],
-              [
-                14.20166667,
-                55.28861111
-              ],
-              [
-                14.08333333,
-                55.25277778
-              ],
-              [
-                13.88694444,
-                55.26805556
-              ],
-              [
-                13.7325,
-                55.33388889
-              ],
-              [
-                13.80166667,
-                55.45111111
-              ],
-              [
-                13.80055556,
-                55.45222222
-              ],
-              [
-                14.00361111,
-                55.45805556
-              ]
-            ]
-          ]
-        ]
-      },
-      "geometry_name": "the_geom",
-      "properties": {
-        "NAME": "NYBROSTRAND",
-        "ID": "ESR548_1",
-        "DESIG": "ESR548",
-        "LOWER": "SFC",
-        "UPPER": "FL125",
-        "FROM": "2026-11-24T06:00Z",
-        "TO": "2026-11-26T14:00Z",
-        "SCHEDULE": "24 – 26 NOV 2026 0600 – 1400",
-        "COM_SE": "Tillfälligt restriktionsområde ESR548 Nybrostrand upprättas för militär flygverksamhet.\nInom området gäller förbud mot all luftfart som inte ingår i verksamheten.",
-        "COM_EN": "Temporary restricted area ESR548 Nybrostrand established for military aviation operations.\nFlight within the area prohibited for all non-participating aircraft.",
-        "URL": "https://aro.lfv.se/content/eaip/AIRAC%20AIP%20AMDT%207-2026_2026_11_26/eSUP/AIP%20SUP%20215-2026_2026_11_24/ES-SUP-en-GB.html",
-        "COORD": "",
-        "LOW_UOM": "",
-        "UP_UOM": "",
-        "name": "NYBROSTRAND",
-        "type": "REQ_AUTHORIZATION",
-        "reason": [
-          "OTHER"
-        ],
-        "comment": "Tillfälligt restriktionsområde ESR548 Nybrostrand upprättas för militär flygverksamhet.\nInom området gäller förbud mot all luftfart som inte ingår i verksamheten.",
-        "validFrom": "2026-11-24T06:00Z",
-        "validTo": "2026-11-26T14:00Z",
-        "layer": {
-          "lower": "SFC",
-          "upper": "FL125",
-          "uom": "ft AMSL",
-          "lowerReference": "AGL",
-          "upperReference": "AMSL"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "SUP.35",
-      "geometry": {
-        "type": "MultiPolygon",
-        "coordinates": [
-          [
-            [
-              [
-                11.37638889,
-                58.25638889
-              ],
-              [
-                11.53166667,
-                58.2575
-              ],
-              [
-                11.56833333,
-                58.1375
-              ],
-              [
-                11.45194444,
-                58.12972222
-              ],
-              [
-                11.37638889,
-                58.25638889
-              ]
-            ]
-          ]
-        ]
-      },
-      "geometry_name": "the_geom",
-      "properties": {
-        "NAME": "ELLOS",
-        "ID": "ESR589_1",
-        "DESIG": "ESR589",
-        "LOWER": "SFC",
-        "UPPER": "2500",
-        "FROM": "2026-11-24T06:00Z",
-        "TO": "2026-11-28T17:00Z",
-        "SCHEDULE": "24 NOV 2026 0600 – 28 NOV 2026 1700",
-        "COM_SE": "Tillfälliga restriktionsområden kring Uddevalla upprättas för militär flygverksamhet.\nInom områdena gäller förbud mot all luftfart som inte ingår i verksamheten.",
-        "COM_EN": "Temporary restricted areas near Uddevalla established for military aviation operations.\nFlight within the areas prohibited for all non-participating aircraft.",
-        "URL": "https://aro.lfv.se/content/eaip/AIRAC%20AIP%20AMDT%207-2026_2026_11_26/eSUP/AIP%20SUP%20216-2026_2026_11_23/ES-SUP-en-GB.html",
-        "COORD": "",
-        "LOW_UOM": "",
-        "UP_UOM": "ft AMSL",
-        "name": "ELLOS",
-        "type": "REQ_AUTHORIZATION",
-        "reason": [
-          "OTHER"
-        ],
-        "comment": "Tillfälliga restriktionsområden kring Uddevalla upprättas för militär flygverksamhet.\nInom områdena gäller förbud mot all luftfart som inte ingår i verksamheten.",
-        "validFrom": "2026-11-24T06:00Z",
-        "validTo": "2026-11-28T17:00Z",
-        "layer": {
-          "lower": "SFC",
-          "upper": "2500",
-          "uom": "ft AMSL",
-          "lowerReference": "AGL",
-          "upperReference": "AMSL"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "SUP.36",
-      "geometry": {
-        "type": "MultiPolygon",
-        "coordinates": [
-          [
-            [
-              [
-                11.6375,
-                58.44274402
-              ],
-              [
-                11.64218467,
-                58.44268375
-              ],
-              [
-                11.646858,
-                58.44250308
-              ],
-              [
-                11.6515087,
-                58.44220244
-              ],
-              [
-                11.6561255,
-                58.44178258
-              ],
-              [
-                11.66069725,
-                58.4412445
-              ],
-              [
-                11.66521288,
-                58.4405895
-              ],
-              [
-                11.66966147,
-                58.43981917
-              ],
-              [
-                11.67403228,
-                58.43893537
-              ],
-              [
-                11.67831473,
-                58.43794024
-              ],
-              [
-                11.68249848,
-                58.43683619
-              ],
-              [
-                11.68657341,
-                58.43562588
-              ],
-              [
-                11.69052969,
-                58.43431225
-              ],
-              [
-                11.69435776,
-                58.43289846
-              ],
-              [
-                11.69804839,
-                58.43138794
-              ],
-              [
-                11.70159268,
-                58.42978433
-              ],
-              [
-                11.70498207,
-                58.42809152
-              ],
-              [
-                11.70820841,
-                58.4263136
-              ],
-              [
-                11.71126391,
-                58.42445485
-              ],
-              [
-                11.71414123,
-                58.42251977
-              ],
-              [
-                11.71683345,
-                58.42051303
-              ],
-              [
-                11.7193341,
-                58.41843949
-              ],
-              [
-                11.72163717,
-                58.41630414
-              ],
-              [
-                11.72373715,
-                58.41411215
-              ],
-              [
-                11.72562899,
-                58.41186879
-              ],
-              [
-                11.72730818,
-                58.40957949
-              ],
-              [
-                11.7287707,
-                58.40724978
-              ],
-              [
-                11.73001307,
-                58.40488526
-              ],
-              [
-                11.73103235,
-                58.40249164
-              ],
-              [
-                11.73182611,
-                58.4000747
-              ],
-              [
-                11.73239249,
-                58.39764026
-              ],
-              [
-                11.73273017,
-                58.39519418
-              ],
-              [
-                11.73283839,
-                58.39274237
-              ],
-              [
-                11.73271693,
-                58.39029073
-              ],
-              [
-                11.73236613,
-                58.38784517
-              ],
-              [
-                11.73178689,
-                58.38541157
-              ],
-              [
-                11.73098064,
-                58.3829958
-              ],
-              [
-                11.72994939,
-                58.38060367
-              ],
-              [
-                11.72869564,
-                58.37824094
-              ],
-              [
-                11.72722247,
-                58.37591329
-              ],
-              [
-                11.72553345,
-                58.37362632
-              ],
-              [
-                11.72363271,
-                58.37138554
-              ],
-              [
-                11.72152484,
-                58.36919634
-              ],
-              [
-                11.71921495,
-                58.36706397
-              ],
-              [
-                11.71670863,
-                58.36499357
-              ],
-              [
-                11.71401194,
-                58.3629901
-              ],
-              [
-                11.7111314,
-                58.3610584
-              ],
-              [
-                11.70807395,
-                58.35920309
-              ],
-              [
-                11.70484696,
-                58.35742863
-              ],
-              [
-                11.70145822,
-                58.35573929
-              ],
-              [
-                11.69791588,
-                58.35413912
-              ],
-              [
-                11.69422847,
-                58.35263197
-              ],
-              [
-                11.69040487,
-                58.35122145
-              ],
-              [
-                11.68645425,
-                58.34991096
-              ],
-              [
-                11.68238614,
-                58.34870363
-              ],
-              [
-                11.67821029,
-                58.34760237
-              ],
-              [
-                11.67393674,
-                58.34660981
-              ],
-              [
-                11.66957576,
-                58.34572835
-              ],
-              [
-                11.66513782,
-                58.34496009
-              ],
-              [
-                11.66063356,
-                58.34430688
-              ],
-              [
-                11.6560738,
-                58.34377028
-              ],
-              [
-                11.65146948,
-                58.34335159
-              ],
-              [
-                11.64683164,
-                58.3430518
-              ],
-              [
-                11.64217143,
-                58.34287164
-              ],
-              [
-                11.6375,
-                58.34281154
-              ],
-              [
-                11.63282857,
-                58.34287164
-              ],
-              [
-                11.62816836,
-                58.3430518
-              ],
-              [
-                11.62353052,
-                58.34335159
-              ],
-              [
-                11.6189262,
-                58.34377028
-              ],
-              [
-                11.61436644,
-                58.34430688
-              ],
-              [
-                11.60986218,
-                58.34496009
-              ],
-              [
-                11.60542424,
-                58.34572835
-              ],
-              [
-                11.60106326,
-                58.34660981
-              ],
-              [
-                11.59678971,
-                58.34760237
-              ],
-              [
-                11.59261386,
-                58.34870363
-              ],
-              [
-                11.58854575,
-                58.34991096
-              ],
-              [
-                11.58459513,
-                58.35122145
-              ],
-              [
-                11.58077153,
-                58.35263197
-              ],
-              [
-                11.57708412,
-                58.35413912
-              ],
-              [
-                11.57354178,
-                58.35573929
-              ],
-              [
-                11.57015304,
-                58.35742863
-              ],
-              [
-                11.56692605,
-                58.35920309
-              ],
-              [
-                11.5638686,
-                58.3610584
-              ],
-              [
-                11.56098806,
-                58.3629901
-              ],
-              [
-                11.55829137,
-                58.36499357
-              ],
-              [
-                11.55578505,
-                58.36706397
-              ],
-              [
-                11.55347516,
-                58.36919634
-              ],
-              [
-                11.55136729,
-                58.37138554
-              ],
-              [
-                11.54946655,
-                58.37362632
-              ],
-              [
-                11.54777753,
-                58.37591329
-              ],
-              [
-                11.54630436,
-                58.37824094
-              ],
-              [
-                11.54505061,
-                58.38060367
-              ],
-              [
-                11.54401936,
-                58.3829958
-              ],
-              [
-                11.54321311,
-                58.38541157
-              ],
-              [
-                11.54263387,
-                58.38784517
-              ],
-              [
-                11.54228307,
-                58.39029073
-              ],
-              [
-                11.54216161,
-                58.39274237
-              ],
-              [
-                11.54226983,
-                58.39519418
-              ],
-              [
-                11.54260751,
-                58.39764026
-              ],
-              [
-                11.54317389,
-                58.4000747
-              ],
-              [
-                11.54396765,
-                58.40249164
-              ],
-              [
-                11.54498693,
-                58.40488526
-              ],
-              [
-                11.5462293,
-                58.40724978
-              ],
-              [
-                11.54769182,
-                58.40957949
-              ],
-              [
-                11.54937101,
-                58.41186879
-              ],
-              [
-                11.55126285,
-                58.41411215
-              ],
-              [
-                11.55336283,
-                58.41630414
-              ],
-              [
-                11.5556659,
-                58.41843949
-              ],
-              [
-                11.55816655,
-                58.42051303
-              ],
-              [
-                11.56085877,
-                58.42251977
-              ],
-              [
-                11.56373609,
-                58.42445485
-              ],
-              [
-                11.56679159,
-                58.4263136
-              ],
-              [
-                11.57001793,
-                58.42809152
-              ],
-              [
-                11.57340732,
-                58.42978433
-              ],
-              [
-                11.57695161,
-                58.43138794
-              ],
-              [
-                11.58064224,
-                58.43289846
-              ],
-              [
-                11.58447031,
-                58.43431225
-              ],
-              [
-                11.58842659,
-                58.43562588
-              ],
-              [
-                11.59250152,
-                58.43683619
-              ],
-              [
-                11.59668527,
-                58.43794024
-              ],
-              [
-                11.60096772,
-                58.43893537
-              ],
-              [
-                11.60533853,
-                58.43981917
-              ],
-              [
-                11.60978712,
-                58.4405895
-              ],
-              [
-                11.61430275,
-                58.4412445
-              ],
-              [
-                11.6188745,
-                58.44178258
-              ],
-              [
-                11.6234913,
-                58.44220244
-              ],
-              [
-                11.628142,
-                58.44250308
-              ],
-              [
-                11.63281533,
-                58.44268375
-              ],
-              [
-                11.6375,
-                58.44274402
-              ]
-            ]
-          ]
-        ]
-      },
-      "geometry_name": "the_geom",
-      "properties": {
-        "NAME": "GUNNARBY",
-        "ID": "ESR588_1",
-        "DESIG": "ESR588",
-        "LOWER": "SFC",
-        "UPPER": "2500",
-        "FROM": "2026-11-23T08:00Z",
-        "TO": "2026-11-28T17:00Z",
-        "SCHEDULE": "23 NOV 2026 0800 – 28 NOV 2026 1700",
-        "COM_SE": "Tillfälliga restriktionsområden kring Uddevalla upprättas för militär flygverksamhet.\nInom områdena gäller förbud mot all luftfart som inte ingår i verksamheten.",
-        "COM_EN": "Temporary restricted areas near Uddevalla established for military aviation operations.\nFlight within the areas prohibited for all non-participating aircraft.",
-        "URL": "https://aro.lfv.se/content/eaip/AIRAC%20AIP%20AMDT%207-2026_2026_11_26/eSUP/AIP%20SUP%20216-2026_2026_11_23/ES-SUP-en-GB.html",
-        "COORD": "A circle with radius 3 NM centered on 582334N 0113815E",
-        "LOW_UOM": "",
-        "UP_UOM": "ft AMSL",
-        "name": "GUNNARBY",
-        "type": "REQ_AUTHORIZATION",
-        "reason": [
-          "OTHER"
-        ],
-        "comment": "Tillfälliga restriktionsområden kring Uddevalla upprättas för militär flygverksamhet.\nInom områdena gäller förbud mot all luftfart som inte ingår i verksamheten.",
-        "validFrom": "2026-11-23T08:00Z",
-        "validTo": "2026-11-28T17:00Z",
-        "layer": {
-          "lower": "SFC",
-          "upper": "2500",
-          "uom": "ft AMSL",
-          "lowerReference": "AGL",
-          "upperReference": "AMSL"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "SUP.37",
-      "geometry": {
-        "type": "MultiPolygon",
-        "coordinates": [
-          [
-            [
-              [
-                11.85277778,
-                58.59774402
-              ],
-              [
-                11.85748319,
-                58.59768374
-              ],
-              [
-                11.86217722,
-                58.59750307
-              ],
-              [
-                11.8668485,
-                58.59720244
-              ],
-              [
-                11.87148575,
-                58.59678257
-              ],
-              [
-                11.87607773,
-                58.59624449
-              ],
-              [
-                11.88061335,
-                58.59558948
-              ],
-              [
-                11.88508164,
-                58.59481915
-              ],
-              [
-                11.88947179,
-                58.59393534
-              ],
-              [
-                11.8937732,
-                58.5929402
-              ],
-              [
-                11.89797545,
-                58.59183614
-              ],
-              [
-                11.90206842,
-                58.59062582
-              ],
-              [
-                11.9060422,
-                58.58931218
-              ],
-              [
-                11.9098872,
-                58.58789838
-              ],
-              [
-                11.91359415,
-                58.58638785
-              ],
-              [
-                11.91715411,
-                58.58478424
-              ],
-              [
-                11.92055848,
-                58.58309141
-              ],
-              [
-                11.92379907,
-                58.58131348
-              ],
-              [
-                11.92686807,
-                58.57945472
-              ],
-              [
-                11.9297581,
-                58.57751963
-              ],
-              [
-                11.9324622,
-                58.57551289
-              ],
-              [
-                11.93497388,
-                58.57343933
-              ],
-              [
-                11.93728711,
-                58.57130397
-              ],
-              [
-                11.93939634,
-                58.56911197
-              ],
-              [
-                11.94129652,
-                58.56686861
-              ],
-              [
-                11.9429831,
-                58.5645793
-              ],
-              [
-                11.94445205,
-                58.56224958
-              ],
-              [
-                11.94569988,
-                58.55988505
-              ],
-              [
-                11.94672362,
-                58.55749143
-              ],
-              [
-                11.94752085,
-                58.55507449
-              ],
-              [
-                11.94808969,
-                58.55264004
-              ],
-              [
-                11.94842883,
-                58.55019397
-              ],
-              [
-                11.94853748,
-                58.54774216
-              ],
-              [
-                11.94841544,
-                58.54529052
-              ],
-              [
-                11.94806306,
-                58.54284496
-              ],
-              [
-                11.94748122,
-                58.54041136
-              ],
-              [
-                11.94667137,
-                58.53799559
-              ],
-              [
-                11.94563552,
-                58.53560347
-              ],
-              [
-                11.9443762,
-                58.53324074
-              ],
-              [
-                11.94289648,
-                58.5309131
-              ],
-              [
-                11.94119998,
-                58.52862614
-              ],
-              [
-                11.9392908,
-                58.52638537
-              ],
-              [
-                11.93717359,
-                58.52419617
-              ],
-              [
-                11.93485348,
-                58.52206381
-              ],
-              [
-                11.93233607,
-                58.51999342
-              ],
-              [
-                11.92962745,
-                58.51798997
-              ],
-              [
-                11.92673416,
-                58.51605827
-              ],
-              [
-                11.9236632,
-                58.51420297
-              ],
-              [
-                11.92042195,
-                58.51242852
-              ],
-              [
-                11.91701823,
-                58.51073919
-              ],
-              [
-                11.91346024,
-                58.50913903
-              ],
-              [
-                11.90975655,
-                58.50763189
-              ],
-              [
-                11.90591606,
-                58.50622139
-              ],
-              [
-                11.90194801,
-                58.5049109
-              ],
-              [
-                11.89786193,
-                58.50370358
-              ],
-              [
-                11.89366766,
-                58.50260233
-              ],
-              [
-                11.88937525,
-                58.50160978
-              ],
-              [
-                11.88499503,
-                58.50072833
-              ],
-              [
-                11.8805375,
-                58.49996007
-              ],
-              [
-                11.87601337,
-                58.49930686
-              ],
-              [
-                11.8714335,
-                58.49877027
-              ],
-              [
-                11.86680887,
-                58.49835158
-              ],
-              [
-                11.86215058,
-                58.4980518
-              ],
-              [
-                11.85746981,
-                58.49787164
-              ],
-              [
-                11.85277778,
-                58.49781154
-              ],
-              [
-                11.84808575,
-                58.49787164
-              ],
-              [
-                11.84340498,
-                58.4980518
-              ],
-              [
-                11.83874669,
-                58.49835158
-              ],
-              [
-                11.83412206,
-                58.49877027
-              ],
-              [
-                11.82954218,
-                58.49930686
-              ],
-              [
-                11.82501805,
-                58.49996007
-              ],
-              [
-                11.82056053,
-                58.50072833
-              ],
-              [
-                11.8161803,
-                58.50160978
-              ],
-              [
-                11.8118879,
-                58.50260233
-              ],
-              [
-                11.80769362,
-                58.50370358
-              ],
-              [
-                11.80360755,
-                58.5049109
-              ],
-              [
-                11.7996395,
-                58.50622139
-              ],
-              [
-                11.79579901,
-                58.50763189
-              ],
-              [
-                11.79209531,
-                58.50913903
-              ],
-              [
-                11.78853732,
-                58.51073919
-              ],
-              [
-                11.78513361,
-                58.51242852
-              ],
-              [
-                11.78189236,
-                58.51420297
-              ],
-              [
-                11.77882139,
-                58.51605827
-              ],
-              [
-                11.77592811,
-                58.51798997
-              ],
-              [
-                11.77321949,
-                58.51999342
-              ],
-              [
-                11.77070208,
-                58.52206381
-              ],
-              [
-                11.76838196,
-                58.52419617
-              ],
-              [
-                11.76626475,
-                58.52638537
-              ],
-              [
-                11.76435558,
-                58.52862614
-              ],
-              [
-                11.76265907,
-                58.5309131
-              ],
-              [
-                11.76117936,
-                58.53324074
-              ],
-              [
-                11.75992004,
-                58.53560347
-              ],
-              [
-                11.75888418,
-                58.53799559
-              ],
-              [
-                11.75807434,
-                58.54041136
-              ],
-              [
-                11.7574925,
-                58.54284496
-              ],
-              [
-                11.75714011,
-                58.54529052
-              ],
-              [
-                11.75701807,
-                58.54774216
-              ],
-              [
-                11.75712673,
-                58.55019397
-              ],
-              [
-                11.75746586,
-                58.55264004
-              ],
-              [
-                11.75803471,
-                58.55507449
-              ],
-              [
-                11.75883193,
-                58.55749143
-              ],
-              [
-                11.75985568,
-                58.55988505
-              ],
-              [
-                11.76110351,
-                58.56224958
-              ],
-              [
-                11.76257246,
-                58.5645793
-              ],
-              [
-                11.76425904,
-                58.56686861
-              ],
-              [
-                11.76615921,
-                58.56911197
-              ],
-              [
-                11.76826844,
-                58.57130397
-              ],
-              [
-                11.77058167,
-                58.57343933
-              ],
-              [
-                11.77309335,
-                58.57551289
-              ],
-              [
-                11.77579746,
-                58.57751963
-              ],
-              [
-                11.77868748,
-                58.57945472
-              ],
-              [
-                11.78175649,
-                58.58131348
-              ],
-              [
-                11.78499708,
-                58.58309141
-              ],
-              [
-                11.78840145,
-                58.58478424
-              ],
-              [
-                11.7919614,
-                58.58638785
-              ],
-              [
-                11.79566835,
-                58.58789838
-              ],
-              [
-                11.79951336,
-                58.58931218
-              ],
-              [
-                11.80348714,
-                58.59062582
-              ],
-              [
-                11.8075801,
-                58.59183614
-              ],
-              [
-                11.81178236,
-                58.5929402
-              ],
-              [
-                11.81608376,
-                58.59393534
-              ],
-              [
-                11.82047391,
-                58.59481915
-              ],
-              [
-                11.8249422,
-                58.59558948
-              ],
-              [
-                11.82947782,
-                58.59624449
-              ],
-              [
-                11.83406981,
-                58.59678257
-              ],
-              [
-                11.83870705,
-                58.59720244
-              ],
-              [
-                11.84337834,
-                58.59750307
-              ],
-              [
-                11.84807237,
-                58.59768374
-              ],
-              [
-                11.85277778,
-                58.59774402
-              ]
-            ]
-          ]
-        ]
-      },
-      "geometry_name": "the_geom",
-      "properties": {
-        "NAME": "VALBO-RYR",
-        "ID": "ESR590_1",
-        "DESIG": "ESR590",
-        "LOWER": "SFC",
-        "UPPER": "2500",
-        "FROM": "2026-11-24T06:00Z",
-        "TO": "2026-11-28T17:00Z",
-        "SCHEDULE": "24 NOV 2026 0600 – 28 NOV 2026 1700",
-        "COM_SE": "Tillfälliga restriktionsområden kring Uddevalla upprättas för militär flygverksamhet.\nInom områdena gäller förbud mot all luftfart som inte ingår i verksamheten.",
-        "COM_EN": "Temporary restricted areas near Uddevalla established for military aviation operations.\nFlight within the areas prohibited for all non-participating aircraft.",
-        "URL": "https://aro.lfv.se/content/eaip/AIRAC%20AIP%20AMDT%207-2026_2026_11_26/eSUP/AIP%20SUP%20216-2026_2026_11_23/ES-SUP-en-GB.html",
-        "COORD": "A circle with radius 3 NM centered on 583252N 0115110E",
-        "LOW_UOM": "",
-        "UP_UOM": "ft AMSL",
-        "name": "VALBO-RYR",
-        "type": "REQ_AUTHORIZATION",
-        "reason": [
-          "OTHER"
-        ],
-        "comment": "Tillfälliga restriktionsområden kring Uddevalla upprättas för militär flygverksamhet.\nInom områdena gäller förbud mot all luftfart som inte ingår i verksamheten.",
-        "validFrom": "2026-11-24T06:00Z",
-        "validTo": "2026-11-28T17:00Z",
-        "layer": {
-          "lower": "SFC",
-          "upper": "2500",
-          "uom": "ft AMSL",
-          "lowerReference": "AGL",
-          "upperReference": "AMSL"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "SUP.38",
-      "geometry": {
-        "type": "MultiPolygon",
-        "coordinates": [
-          [
-            [
-              [
-                11.34194444,
-                58.45996624
-              ],
-              [
-                11.34663141,
-                58.45990597
-              ],
-              [
-                11.35130703,
-                58.4597253
-              ],
-              [
-                11.35596,
-                58.45942467
-              ],
-              [
-                11.36057907,
-                58.4590048
-              ],
-              [
-                11.36515305,
-                58.45846672
-              ],
-              [
-                11.36967089,
-                58.45781172
-              ],
-              [
-                11.37412167,
-                58.45704139
-              ],
-              [
-                11.37849461,
-                58.45615759
-              ],
-              [
-                11.38277916,
-                58.45516246
-              ],
-              [
-                11.38696495,
-                58.45405841
-              ],
-              [
-                11.39104188,
-                58.4528481
-              ],
-              [
-                11.39500009,
-                58.45153446
-              ],
-              [
-                11.39883004,
-                58.45012067
-              ],
-              [
-                11.40252248,
-                58.44861015
-              ],
-              [
-                11.40606849,
-                58.44700654
-              ],
-              [
-                11.40945954,
-                58.44531373
-              ],
-              [
-                11.41268745,
-                58.4435358
-              ],
-              [
-                11.41574445,
-                58.44167706
-              ],
-              [
-                11.41862318,
-                58.43974198
-              ],
-              [
-                11.42131671,
-                58.43773524
-              ],
-              [
-                11.42381858,
-                58.43566169
-              ],
-              [
-                11.42612278,
-                58.43352635
-              ],
-              [
-                11.42822377,
-                58.43133435
-              ],
-              [
-                11.43011654,
-                58.42909099
-              ],
-              [
-                11.43179654,
-                58.42680169
-              ],
-              [
-                11.43325978,
-                58.42447198
-              ],
-              [
-                11.43450276,
-                58.42210746
-              ],
-              [
-                11.43552252,
-                58.41971384
-              ],
-              [
-                11.43631667,
-                58.4172969
-              ],
-              [
-                11.43688332,
-                58.41486245
-              ],
-              [
-                11.43722116,
-                58.41241638
-              ],
-              [
-                11.43732943,
-                58.40996457
-              ],
-              [
-                11.4372079,
-                58.40751293
-              ],
-              [
-                11.43685693,
-                58.40506737
-              ],
-              [
-                11.4362774,
-                58.40263377
-              ],
-              [
-                11.43547076,
-                58.400218
-              ],
-              [
-                11.43443899,
-                58.39782587
-              ],
-              [
-                11.43318463,
-                58.39546314
-              ],
-              [
-                11.43171073,
-                58.39313549
-              ],
-              [
-                11.43002089,
-                58.39084853
-              ],
-              [
-                11.42811921,
-                58.38860775
-              ],
-              [
-                11.42601031,
-                58.38641854
-              ],
-              [
-                11.42369929,
-                58.38428618
-              ],
-              [
-                11.42119175,
-                58.38221577
-              ],
-              [
-                11.41849374,
-                58.38021231
-              ],
-              [
-                11.41561179,
-                58.3782806
-              ],
-              [
-                11.41255284,
-                58.37642529
-              ],
-              [
-                11.40932428,
-                58.37465084
-              ],
-              [
-                11.40593388,
-                58.3729615
-              ],
-              [
-                11.40238981,
-                58.37136133
-              ],
-              [
-                11.3987006,
-                58.36985418
-              ],
-              [
-                11.39487512,
-                58.36844367
-              ],
-              [
-                11.39092258,
-                58.36713318
-              ],
-              [
-                11.38685248,
-                58.36592585
-              ],
-              [
-                11.3826746,
-                58.36482459
-              ],
-              [
-                11.37839896,
-                58.36383203
-              ],
-              [
-                11.37403585,
-                58.36295057
-              ],
-              [
-                11.36959574,
-                58.36218231
-              ],
-              [
-                11.36508929,
-                58.3615291
-              ],
-              [
-                11.3605273,
-                58.3609925
-              ],
-              [
-                11.35592074,
-                58.36057381
-              ],
-              [
-                11.35128064,
-                58.36027402
-              ],
-              [
-                11.34661815,
-                58.36009386
-              ],
-              [
-                11.34194444,
-                58.36003376
-              ],
-              [
-                11.33727074,
-                58.36009386
-              ],
-              [
-                11.33260825,
-                58.36027402
-              ],
-              [
-                11.32796815,
-                58.36057381
-              ],
-              [
-                11.32336159,
-                58.3609925
-              ],
-              [
-                11.3187996,
-                58.3615291
-              ],
-              [
-                11.31429315,
-                58.36218231
-              ],
-              [
-                11.30985303,
-                58.36295057
-              ],
-              [
-                11.30548992,
-                58.36383203
-              ],
-              [
-                11.30121429,
-                58.36482459
-              ],
-              [
-                11.29703641,
-                58.36592585
-              ],
-              [
-                11.2929663,
-                58.36713318
-              ],
-              [
-                11.28901376,
-                58.36844367
-              ],
-              [
-                11.28518829,
-                58.36985418
-              ],
-              [
-                11.28149908,
-                58.37136133
-              ],
-              [
-                11.27795501,
-                58.3729615
-              ],
-              [
-                11.27456461,
-                58.37465084
-              ],
-              [
-                11.27133605,
-                58.37642529
-              ],
-              [
-                11.2682771,
-                58.3782806
-              ],
-              [
-                11.26539515,
-                58.38021231
-              ],
-              [
-                11.26269714,
-                58.38221577
-              ],
-              [
-                11.2601896,
-                58.38428618
-              ],
-              [
-                11.25787858,
-                58.38641854
-              ],
-              [
-                11.25576968,
-                58.38860775
-              ],
-              [
-                11.253868,
-                58.39084853
-              ],
-              [
-                11.25217816,
-                58.39313549
-              ],
-              [
-                11.25070426,
-                58.39546314
-              ],
-              [
-                11.2494499,
-                58.39782587
-              ],
-              [
-                11.24841813,
-                58.400218
-              ],
-              [
-                11.24761149,
-                58.40263377
-              ],
-              [
-                11.24703196,
-                58.40506737
-              ],
-              [
-                11.24668099,
-                58.40751293
-              ],
-              [
-                11.24655946,
-                58.40996457
-              ],
-              [
-                11.24666773,
-                58.41241638
-              ],
-              [
-                11.24700557,
-                58.41486245
-              ],
-              [
-                11.24757222,
-                58.4172969
-              ],
-              [
-                11.24836637,
-                58.41971384
-              ],
-              [
-                11.24938613,
-                58.42210746
-              ],
-              [
-                11.25062911,
-                58.42447198
-              ],
-              [
-                11.25209235,
-                58.42680169
-              ],
-              [
-                11.25377235,
-                58.42909099
-              ],
-              [
-                11.25566512,
-                58.43133435
-              ],
-              [
-                11.25776611,
-                58.43352635
-              ],
-              [
-                11.26007031,
-                58.43566169
-              ],
-              [
-                11.26257217,
-                58.43773524
-              ],
-              [
-                11.26526571,
-                58.43974198
-              ],
-              [
-                11.26814444,
-                58.44167706
-              ],
-              [
-                11.27120143,
-                58.4435358
-              ],
-              [
-                11.27442935,
-                58.44531373
-              ],
-              [
-                11.2778204,
-                58.44700654
-              ],
-              [
-                11.28136641,
-                58.44861015
-              ],
-              [
-                11.28505885,
-                58.45012067
-              ],
-              [
-                11.2888888,
-                58.45153446
-              ],
-              [
-                11.29284701,
-                58.4528481
-              ],
-              [
-                11.29692394,
-                58.45405841
-              ],
-              [
-                11.30110973,
-                58.45516246
-              ],
-              [
-                11.30539428,
-                58.45615759
-              ],
-              [
-                11.30976722,
-                58.45704139
-              ],
-              [
-                11.314218,
-                58.45781172
-              ],
-              [
-                11.31873584,
-                58.45846672
-              ],
-              [
-                11.32330982,
-                58.4590048
-              ],
-              [
-                11.32792889,
-                58.45942467
-              ],
-              [
-                11.33258186,
-                58.4597253
-              ],
-              [
-                11.33725748,
-                58.45990597
-              ],
-              [
-                11.34194444,
-                58.45996624
-              ]
-            ]
-          ]
-        ]
-      },
-      "geometry_name": "the_geom",
-      "properties": {
-        "NAME": "VÄJERN",
-        "ID": "ESR591_1",
-        "DESIG": "ESR591",
-        "LOWER": "SFC",
-        "UPPER": "2500",
-        "FROM": "2026-11-24T06:00Z",
-        "TO": "2026-11-28T17:00Z",
-        "SCHEDULE": "24 NOV 2026 0600 – 28 NOV 2026 1700",
-        "COM_SE": "Tillfälliga restriktionsområden kring Uddevalla upprättas för militär flygverksamhet.\nInom områdena gäller förbud mot all luftfart som inte ingår i verksamheten.",
-        "COM_EN": "Temporary restricted areas near Uddevalla established for military aviation operations.\nFlight within the areas prohibited for all non-participating aircraft.",
-        "URL": "https://aro.lfv.se/content/eaip/AIRAC%20AIP%20AMDT%207-2026_2026_11_26/eSUP/AIP%20SUP%20216-2026_2026_11_23/ES-SUP-en-GB.html",
-        "COORD": "A circle with radius 3 NM centered on 582436N 0112031E",
-        "LOW_UOM": "",
-        "UP_UOM": "ft AMSL",
-        "name": "VÄJERN",
-        "type": "REQ_AUTHORIZATION",
-        "reason": [
-          "OTHER"
-        ],
-        "comment": "Tillfälliga restriktionsområden kring Uddevalla upprättas för militär flygverksamhet.\nInom områdena gäller förbud mot all luftfart som inte ingår i verksamheten.",
-        "validFrom": "2026-11-24T06:00Z",
-        "validTo": "2026-11-28T17:00Z",
-        "layer": {
-          "lower": "SFC",
-          "upper": "2500",
-          "uom": "ft AMSL",
-          "lowerReference": "AGL",
-          "upperReference": "AMSL"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "SUP.39",
-      "geometry": {
-        "type": "MultiPolygon",
-        "coordinates": [
-          [
-            [
-              [
-                11.45305556,
-                58.38191068
-              ],
-              [
-                11.45773214,
-                58.38185041
-              ],
-              [
-                11.46239741,
-                58.38166974
-              ],
-              [
-                11.46704009,
-                58.38136911
-              ],
-              [
-                11.47164893,
-                58.38094925
-              ],
-              [
-                11.47621279,
-                58.38041117
-              ],
-              [
-                11.48072063,
-                58.37975617
-              ],
-              [
-                11.48516155,
-                58.37898585
-              ],
-              [
-                11.48952482,
-                58.37810205
-              ],
-              [
-                11.49379989,
-                58.37710692
-              ],
-              [
-                11.49797642,
-                58.37600287
-              ],
-              [
-                11.50204433,
-                58.37479257
-              ],
-              [
-                11.50599379,
-                58.37347894
-              ],
-              [
-                11.50981527,
-                58.37206515
-              ],
-              [
-                11.51349954,
-                58.37055464
-              ],
-              [
-                11.51703772,
-                58.36895104
-              ],
-              [
-                11.52042128,
-                58.36725823
-              ],
-              [
-                11.52364206,
-                58.36548031
-              ],
-              [
-                11.5266923,
-                58.36362156
-              ],
-              [
-                11.52956467,
-                58.36168649
-              ],
-              [
-                11.53225226,
-                58.35967976
-              ],
-              [
-                11.53474861,
-                58.35760622
-              ],
-              [
-                11.53704773,
-                58.35547087
-              ],
-              [
-                11.53914409,
-                58.35327888
-              ],
-              [
-                11.54103269,
-                58.35103553
-              ],
-              [
-                11.542709,
-                58.34874623
-              ],
-              [
-                11.54416902,
-                58.34641652
-              ],
-              [
-                11.54540926,
-                58.344052
-              ],
-              [
-                11.5464268,
-                58.34165839
-              ],
-              [
-                11.54721921,
-                58.33924145
-              ],
-              [
-                11.54778462,
-                58.33680701
-              ],
-              [
-                11.54812174,
-                58.33436093
-              ],
-              [
-                11.54822979,
-                58.33190912
-              ],
-              [
-                11.54810855,
-                58.32945748
-              ],
-              [
-                11.54775837,
-                58.32701192
-              ],
-              [
-                11.54718015,
-                58.32457832
-              ],
-              [
-                11.54637531,
-                58.32216255
-              ],
-              [
-                11.54534584,
-                58.31977042
-              ],
-              [
-                11.54409426,
-                58.31740768
-              ],
-              [
-                11.54262364,
-                58.31508003
-              ],
-              [
-                11.54093755,
-                58.31279306
-              ],
-              [
-                11.53904008,
-                58.31055228
-              ],
-              [
-                11.53693585,
-                58.30836307
-              ],
-              [
-                11.53462995,
-                58.3062307
-              ],
-              [
-                11.53212795,
-                58.30416029
-              ],
-              [
-                11.52943591,
-                58.30215683
-              ],
-              [
-                11.52656033,
-                58.30022511
-              ],
-              [
-                11.52350815,
-                58.2983698
-              ],
-              [
-                11.52028672,
-                58.29659534
-              ],
-              [
-                11.51690381,
-                58.29490599
-              ],
-              [
-                11.51336757,
-                58.29330582
-              ],
-              [
-                11.50968651,
-                58.29179867
-              ],
-              [
-                11.50586948,
-                58.29038815
-              ],
-              [
-                11.50192566,
-                58.28907765
-              ],
-              [
-                11.49786454,
-                58.28787032
-              ],
-              [
-                11.49369587,
-                58.28676905
-              ],
-              [
-                11.48942968,
-                58.28577649
-              ],
-              [
-                11.48507619,
-                58.28489503
-              ],
-              [
-                11.48064587,
-                58.28412676
-              ],
-              [
-                11.47614936,
-                58.28347355
-              ],
-              [
-                11.47159743,
-                58.28293695
-              ],
-              [
-                11.46700103,
-                58.28251825
-              ],
-              [
-                11.46237116,
-                58.28221847
-              ],
-              [
-                11.45771895,
-                58.28203831
-              ],
-              [
-                11.45305556,
-                58.28197821
-              ],
-              [
-                11.44839216,
-                58.28203831
-              ],
-              [
-                11.44373995,
-                58.28221847
-              ],
-              [
-                11.43911009,
-                58.28251825
-              ],
-              [
-                11.43451368,
-                58.28293695
-              ],
-              [
-                11.42996175,
-                58.28347355
-              ],
-              [
-                11.42546524,
-                58.28412676
-              ],
-              [
-                11.42103492,
-                58.28489503
-              ],
-              [
-                11.41668144,
-                58.28577649
-              ],
-              [
-                11.41241524,
-                58.28676905
-              ],
-              [
-                11.40824657,
-                58.28787032
-              ],
-              [
-                11.40418545,
-                58.28907765
-              ],
-              [
-                11.40024164,
-                58.29038815
-              ],
-              [
-                11.39642461,
-                58.29179867
-              ],
-              [
-                11.39274354,
-                58.29330582
-              ],
-              [
-                11.3892073,
-                58.29490599
-              ],
-              [
-                11.38582439,
-                58.29659534
-              ],
-              [
-                11.38260296,
-                58.2983698
-              ],
-              [
-                11.37955078,
-                58.30022511
-              ],
-              [
-                11.3766752,
-                58.30215683
-              ],
-              [
-                11.37398316,
-                58.30416029
-              ],
-              [
-                11.37148116,
-                58.3062307
-              ],
-              [
-                11.36917526,
-                58.30836307
-              ],
-              [
-                11.36707103,
-                58.31055228
-              ],
-              [
-                11.36517357,
-                58.31279306
-              ],
-              [
-                11.36348747,
-                58.31508003
-              ],
-              [
-                11.36201685,
-                58.31740768
-              ],
-              [
-                11.36076527,
-                58.31977042
-              ],
-              [
-                11.35973581,
-                58.32216255
-              ],
-              [
-                11.35893097,
-                58.32457832
-              ],
-              [
-                11.35835274,
-                58.32701192
-              ],
-              [
-                11.35800256,
-                58.32945748
-              ],
-              [
-                11.35788132,
-                58.33190912
-              ],
-              [
-                11.35798937,
-                58.33436093
-              ],
-              [
-                11.35832649,
-                58.33680701
-              ],
-              [
-                11.35889191,
-                58.33924145
-              ],
-              [
-                11.35968431,
-                58.34165839
-              ],
-              [
-                11.36070185,
-                58.344052
-              ],
-              [
-                11.36194209,
-                58.34641652
-              ],
-              [
-                11.36340211,
-                58.34874623
-              ],
-              [
-                11.36507842,
-                58.35103553
-              ],
-              [
-                11.36696702,
-                58.35327888
-              ],
-              [
-                11.36906338,
-                58.35547087
-              ],
-              [
-                11.3713625,
-                58.35760622
-              ],
-              [
-                11.37385885,
-                58.35967976
-              ],
-              [
-                11.37654644,
-                58.36168649
-              ],
-              [
-                11.37941881,
-                58.36362156
-              ],
-              [
-                11.38246906,
-                58.36548031
-              ],
-              [
-                11.38568984,
-                58.36725823
-              ],
-              [
-                11.38907339,
-                58.36895104
-              ],
-              [
-                11.39261157,
-                58.37055464
-              ],
-              [
-                11.39629584,
-                58.37206515
-              ],
-              [
-                11.40011732,
-                58.37347894
-              ],
-              [
-                11.40406678,
-                58.37479257
-              ],
-              [
-                11.40813469,
-                58.37600287
-              ],
-              [
-                11.41231122,
-                58.37710692
-              ],
-              [
-                11.41658629,
-                58.37810205
-              ],
-              [
-                11.42094956,
-                58.37898585
-              ],
-              [
-                11.42539048,
-                58.37975617
-              ],
-              [
-                11.42989833,
-                58.38041117
-              ],
-              [
-                11.43446219,
-                58.38094925
-              ],
-              [
-                11.43907103,
-                58.38136911
-              ],
-              [
-                11.4437137,
-                58.38166974
-              ],
-              [
-                11.44837897,
-                58.38185041
-              ],
-              [
-                11.45305556,
-                58.38191068
-              ]
-            ]
-          ]
-        ]
-      },
-      "geometry_name": "the_geom",
-      "properties": {
-        "NAME": "KOLLERÖD",
-        "ID": "ESR592_1",
-        "DESIG": "ESR592",
-        "LOWER": "SFC",
-        "UPPER": "2500",
-        "FROM": "2026-11-24T06:00Z",
-        "TO": "2026-11-28T17:00Z",
-        "SCHEDULE": "24 NOV 2026 0600 – 28 NOV 2026 1700",
-        "COM_SE": "Tillfälliga restriktionsområden kring Uddevalla upprättas för militär flygverksamhet.\nInom områdena gäller förbud mot all luftfart som inte ingår i verksamheten.",
-        "COM_EN": "Temporary restricted areas near Uddevalla established for military aviation operations.\nFlight within the areas prohibited for all non-participating aircraft.",
-        "URL": "https://aro.lfv.se/content/eaip/AIRAC%20AIP%20AMDT%207-2026_2026_11_26/eSUP/AIP%20SUP%20216-2026_2026_11_23/ES-SUP-en-GB.html",
-        "COORD": "A circle with radius 3 NM centered on 581955N 0112711E",
-        "LOW_UOM": "",
-        "UP_UOM": "ft AMSL",
-        "name": "KOLLERÖD",
-        "type": "REQ_AUTHORIZATION",
-        "reason": [
-          "OTHER"
-        ],
-        "comment": "Tillfälliga restriktionsområden kring Uddevalla upprättas för militär flygverksamhet.\nInom områdena gäller förbud mot all luftfart som inte ingår i verksamheten.",
-        "validFrom": "2026-11-24T06:00Z",
-        "validTo": "2026-11-28T17:00Z",
-        "layer": {
-          "lower": "SFC",
-          "upper": "2500",
-          "uom": "ft AMSL",
-          "lowerReference": "AGL",
-          "upperReference": "AMSL"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "SUP.40",
+      "id": "SUP.27",
       "geometry": {
         "type": "MultiPolygon",
         "coordinates": [
@@ -5351,7 +2466,7 @@
     },
     {
       "type": "Feature",
-      "id": "SUP.41",
+      "id": "SUP.28",
       "geometry": {
         "type": "MultiPolygon",
         "coordinates": [
@@ -5440,153 +2555,7 @@
     },
     {
       "type": "Feature",
-      "id": "SUP.42",
-      "geometry": {
-        "type": "MultiPolygon",
-        "coordinates": [
-          [
-            [
-              [
-                11.82944444,
-                57.68888889
-              ],
-              [
-                11.86555556,
-                57.68833333
-              ],
-              [
-                11.8825,
-                57.68611111
-              ],
-              [
-                11.8875,
-                57.67416667
-              ],
-              [
-                11.86666667,
-                57.65833333
-              ],
-              [
-                11.80694444,
-                57.64916667
-              ],
-              [
-                11.77305556,
-                57.65611111
-              ],
-              [
-                11.79027778,
-                57.67722222
-              ],
-              [
-                11.82944444,
-                57.68888889
-              ]
-            ]
-          ]
-        ]
-      },
-      "geometry_name": "the_geom",
-      "properties": {
-        "NAME": "RIVÖFJORDEN",
-        "ID": "ESR528_1",
-        "DESIG": "ESR528",
-        "LOWER": "SFC",
-        "UPPER": "1500",
-        "FROM": "2026-11-30T11:00Z",
-        "TO": "2026-11-30T16:00Z",
-        "SCHEDULE": "30 NOV 1100 – 1600",
-        "COM_SE": "Tillfälliga restriktionsområden kring Göteborg upprättas för militär flygverksamhet.\nInom områdena gäller förbud mot all luftfart som inte ingår i verksamheten.",
-        "COM_EN": "Temporary restricted areas near Gothenburg established for military aviation operations.\nFlight within the areas prohibited for all non-participating aircraft.",
-        "URL": "https://aro.lfv.se/content/eaip/AIRAC%20AIP%20AMDT%207-2026_2026_11_26/eSUP/AIP%20SUP%20223-2026_2026_11_30/ES-SUP-en-GB.html",
-        "COORD": "",
-        "LOW_UOM": "",
-        "UP_UOM": "ft AMSL",
-        "name": "RIVÖFJORDEN",
-        "type": "REQ_AUTHORIZATION",
-        "reason": [
-          "OTHER"
-        ],
-        "comment": "Tillfälliga restriktionsområden kring Göteborg upprättas för militär flygverksamhet.\nInom områdena gäller förbud mot all luftfart som inte ingår i verksamheten.",
-        "validFrom": "2026-11-30T11:00Z",
-        "validTo": "2026-11-30T16:00Z",
-        "layer": {
-          "lower": "SFC",
-          "upper": "1500",
-          "uom": "ft AMSL",
-          "lowerReference": "AGL",
-          "upperReference": "AMSL"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "SUP.43",
-      "geometry": {
-        "type": "MultiPolygon",
-        "coordinates": [
-          [
-            [
-              [
-                11.80611111,
-                57.70083333
-              ],
-              [
-                11.83277778,
-                57.70027778
-              ],
-              [
-                11.83472222,
-                57.68666667
-              ],
-              [
-                11.81416667,
-                57.68194444
-              ],
-              [
-                11.80611111,
-                57.70083333
-              ]
-            ]
-          ]
-        ]
-      },
-      "geometry_name": "the_geom",
-      "properties": {
-        "NAME": "ARENDAL SKANS",
-        "ID": "ESR529_1",
-        "DESIG": "ESR529",
-        "LOWER": "SFC",
-        "UPPER": "1500",
-        "FROM": "2026-12-01T07:00Z",
-        "TO": "2026-12-02T16:00Z",
-        "SCHEDULE": "01 – 02 DEC 0700 – 1600",
-        "COM_SE": "Tillfälliga restriktionsområden kring Göteborg upprättas för militär flygverksamhet.\nInom områdena gäller förbud mot all luftfart som inte ingår i verksamheten.",
-        "COM_EN": "Temporary restricted areas near Gothenburg established for military aviation operations.\nFlight within the areas prohibited for all non-participating aircraft.",
-        "URL": "https://aro.lfv.se/content/eaip/AIRAC%20AIP%20AMDT%207-2026_2026_11_26/eSUP/AIP%20SUP%20223-2026_2026_11_30/ES-SUP-en-GB.html",
-        "COORD": "",
-        "LOW_UOM": "",
-        "UP_UOM": "ft AMSL",
-        "name": "ARENDAL SKANS",
-        "type": "REQ_AUTHORIZATION",
-        "reason": [
-          "OTHER"
-        ],
-        "comment": "Tillfälliga restriktionsområden kring Göteborg upprättas för militär flygverksamhet.\nInom områdena gäller förbud mot all luftfart som inte ingår i verksamheten.",
-        "validFrom": "2026-12-01T07:00Z",
-        "validTo": "2026-12-02T16:00Z",
-        "layer": {
-          "lower": "SFC",
-          "upper": "1500",
-          "uom": "ft AMSL",
-          "lowerReference": "AGL",
-          "upperReference": "AMSL"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "SUP.44",
+      "id": "SUP.29",
       "geometry": {
         "type": "MultiPolygon",
         "coordinates": [
@@ -5651,7 +2620,7 @@
     },
     {
       "type": "Feature",
-      "id": "SUP.45",
+      "id": "SUP.30",
       "geometry": {
         "type": "MultiPolygon",
         "coordinates": [
@@ -5728,7 +2697,7 @@
     },
     {
       "type": "Feature",
-      "id": "SUP.46",
+      "id": "SUP.31",
       "geometry": {
         "type": "MultiPolygon",
         "coordinates": [
@@ -5817,7 +2786,7 @@
     },
     {
       "type": "Feature",
-      "id": "SUP.47",
+      "id": "SUP.32",
       "geometry": {
         "type": "MultiPolygon",
         "coordinates": [
@@ -5994,7 +2963,7 @@
     },
     {
       "type": "Feature",
-      "id": "SUP.48",
+      "id": "SUP.33",
       "geometry": {
         "type": "MultiPolygon",
         "coordinates": [
@@ -6555,7 +3524,7 @@
     },
     {
       "type": "Feature",
-      "id": "SUP.49",
+      "id": "SUP.34",
       "geometry": {
         "type": "MultiPolygon",
         "coordinates": [
@@ -6612,6 +3581,567 @@
         "layer": {
           "lower": "SFC",
           "upper": "FL170",
+          "uom": "ft AMSL",
+          "lowerReference": "AGL",
+          "upperReference": "AMSL"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SUP.35",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                17.125,
+                59.75887651
+              ],
+              [
+                17.12678494,
+                59.75885443
+              ],
+              [
+                17.12856557,
+                59.75878824
+              ],
+              [
+                17.13033759,
+                59.75867811
+              ],
+              [
+                17.13209674,
+                59.75852429
+              ],
+              [
+                17.13383876,
+                59.75832716
+              ],
+              [
+                17.13555946,
+                59.75808719
+              ],
+              [
+                17.13725467,
+                59.75780497
+              ],
+              [
+                17.13892032,
+                59.75748117
+              ],
+              [
+                17.14055238,
+                59.75711658
+              ],
+              [
+                17.14214692,
+                59.75671208
+              ],
+              [
+                17.14370009,
+                59.75626863
+              ],
+              [
+                17.14520815,
+                59.75578732
+              ],
+              [
+                17.14666746,
+                59.7552693
+              ],
+              [
+                17.1480745,
+                59.75471582
+              ],
+              [
+                17.14942588,
+                59.75412822
+              ],
+              [
+                17.15071834,
+                59.75350792
+              ],
+              [
+                17.15194878,
+                59.7528564
+              ],
+              [
+                17.15311422,
+                59.75217524
+              ],
+              [
+                17.15421186,
+                59.7514661
+              ],
+              [
+                17.15523906,
+                59.75073066
+              ],
+              [
+                17.15619334,
+                59.74997071
+              ],
+              [
+                17.15707241,
+                59.74918809
+              ],
+              [
+                17.15787416,
+                59.74838467
+              ],
+              [
+                17.15859666,
+                59.74756239
+              ],
+              [
+                17.15923816,
+                59.74672325
+              ],
+              [
+                17.15979714,
+                59.74586925
+              ],
+              [
+                17.16027225,
+                59.74500246
+              ],
+              [
+                17.16066235,
+                59.74412497
+              ],
+              [
+                17.16096651,
+                59.74323888
+              ],
+              [
+                17.161184,
+                59.74234635
+              ],
+              [
+                17.16131431,
+                59.74144951
+              ],
+              [
+                17.16135713,
+                59.74055053
+              ],
+              [
+                17.16131236,
+                59.73965158
+              ],
+              [
+                17.16118012,
+                59.73875482
+              ],
+              [
+                17.16096073,
+                59.7378624
+              ],
+              [
+                17.16065473,
+                59.73697649
+              ],
+              [
+                17.16026286,
+                59.7360992
+              ],
+              [
+                17.15978607,
+                59.73523267
+              ],
+              [
+                17.15922552,
+                59.73437896
+              ],
+              [
+                17.15858256,
+                59.73354015
+              ],
+              [
+                17.15785876,
+                59.73271824
+              ],
+              [
+                17.15705584,
+                59.73191521
+              ],
+              [
+                17.15617577,
+                59.73113301
+              ],
+              [
+                17.15522065,
+                59.73037351
+              ],
+              [
+                17.15419279,
+                59.72963854
+              ],
+              [
+                17.15309467,
+                59.72892987
+              ],
+              [
+                17.15192895,
+                59.7282492
+              ],
+              [
+                17.15069842,
+                59.72759818
+              ],
+              [
+                17.14940605,
+                59.72697836
+              ],
+              [
+                17.14805495,
+                59.72639125
+              ],
+              [
+                17.14664839,
+                59.72583825
+              ],
+              [
+                17.14518974,
+                59.72532069
+              ],
+              [
+                17.14368252,
+                59.72483982
+              ],
+              [
+                17.14213035,
+                59.7243968
+              ],
+              [
+                17.14053698,
+                59.72399269
+              ],
+              [
+                17.13890623,
+                59.72362847
+              ],
+              [
+                17.13724203,
+                59.723305
+              ],
+              [
+                17.13554839,
+                59.72302307
+              ],
+              [
+                17.13382937,
+                59.72278336
+              ],
+              [
+                17.13208911,
+                59.72258644
+              ],
+              [
+                17.13033181,
+                59.72243279
+              ],
+              [
+                17.12856168,
+                59.72232277
+              ],
+              [
+                17.12678298,
+                59.72225666
+              ],
+              [
+                17.125,
+                59.7222346
+              ],
+              [
+                17.12321702,
+                59.72225666
+              ],
+              [
+                17.12143832,
+                59.72232277
+              ],
+              [
+                17.11966819,
+                59.72243279
+              ],
+              [
+                17.11791089,
+                59.72258644
+              ],
+              [
+                17.11617063,
+                59.72278336
+              ],
+              [
+                17.11445161,
+                59.72302307
+              ],
+              [
+                17.11275797,
+                59.723305
+              ],
+              [
+                17.11109377,
+                59.72362847
+              ],
+              [
+                17.10946302,
+                59.72399269
+              ],
+              [
+                17.10786965,
+                59.7243968
+              ],
+              [
+                17.10631748,
+                59.72483982
+              ],
+              [
+                17.10481026,
+                59.72532069
+              ],
+              [
+                17.10335161,
+                59.72583825
+              ],
+              [
+                17.10194505,
+                59.72639125
+              ],
+              [
+                17.10059395,
+                59.72697836
+              ],
+              [
+                17.09930158,
+                59.72759818
+              ],
+              [
+                17.09807105,
+                59.7282492
+              ],
+              [
+                17.09690533,
+                59.72892987
+              ],
+              [
+                17.09580721,
+                59.72963854
+              ],
+              [
+                17.09477935,
+                59.73037351
+              ],
+              [
+                17.09382423,
+                59.73113301
+              ],
+              [
+                17.09294416,
+                59.73191521
+              ],
+              [
+                17.09214124,
+                59.73271824
+              ],
+              [
+                17.09141744,
+                59.73354015
+              ],
+              [
+                17.09077448,
+                59.73437896
+              ],
+              [
+                17.09021393,
+                59.73523267
+              ],
+              [
+                17.08973714,
+                59.7360992
+              ],
+              [
+                17.08934527,
+                59.73697649
+              ],
+              [
+                17.08903927,
+                59.7378624
+              ],
+              [
+                17.08881988,
+                59.73875482
+              ],
+              [
+                17.08868764,
+                59.73965158
+              ],
+              [
+                17.08864287,
+                59.74055053
+              ],
+              [
+                17.08868569,
+                59.74144951
+              ],
+              [
+                17.088816,
+                59.74234635
+              ],
+              [
+                17.08903349,
+                59.74323888
+              ],
+              [
+                17.08933765,
+                59.74412497
+              ],
+              [
+                17.08972775,
+                59.74500246
+              ],
+              [
+                17.09020286,
+                59.74586925
+              ],
+              [
+                17.09076184,
+                59.74672325
+              ],
+              [
+                17.09140334,
+                59.74756239
+              ],
+              [
+                17.09212584,
+                59.74838467
+              ],
+              [
+                17.09292759,
+                59.74918809
+              ],
+              [
+                17.09380666,
+                59.74997071
+              ],
+              [
+                17.09476094,
+                59.75073066
+              ],
+              [
+                17.09578814,
+                59.7514661
+              ],
+              [
+                17.09688578,
+                59.75217524
+              ],
+              [
+                17.09805122,
+                59.7528564
+              ],
+              [
+                17.09928166,
+                59.75350792
+              ],
+              [
+                17.10057412,
+                59.75412822
+              ],
+              [
+                17.1019255,
+                59.75471582
+              ],
+              [
+                17.10333254,
+                59.7552693
+              ],
+              [
+                17.10479185,
+                59.75578732
+              ],
+              [
+                17.10629991,
+                59.75626863
+              ],
+              [
+                17.10785308,
+                59.75671208
+              ],
+              [
+                17.10944762,
+                59.75711658
+              ],
+              [
+                17.11107968,
+                59.75748117
+              ],
+              [
+                17.11274533,
+                59.75780497
+              ],
+              [
+                17.11444054,
+                59.75808719
+              ],
+              [
+                17.11616124,
+                59.75832716
+              ],
+              [
+                17.11790326,
+                59.75852429
+              ],
+              [
+                17.11966241,
+                59.75867811
+              ],
+              [
+                17.12143443,
+                59.75878824
+              ],
+              [
+                17.12321506,
+                59.75885443
+              ],
+              [
+                17.125,
+                59.75887651
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "NAME": "ENKÖPING",
+        "ID": "ESD982_1",
+        "DESIG": "ESD982",
+        "LOWER": "GND",
+        "UPPER": "4500",
+        "FROM": "2026-12-19T06:00Z",
+        "TO": "2027-04-25T19:00Z",
+        "SCHEDULE": "19-20, 26-31\nDEC 2026\n0600-2000\n1-3, 6, 9-10, 16-17, 23-24, 30-31\nJAN 2027\n0600-2000\n6-7, 13-14, 20-21, 27-28\nFEB\n0600-2000\n6-7, 13-14, 20-21, 26-27\nMAR\n0600-2000\n28-29\nMAR\n0500-1900\n3-4, 10-11, 17-18, 24-25\nAPR\n0500-1900",
+        "COM_SE": "Det tillfälliga farliga området ESD982 Enköping upprättas för verksamhet med obemannade raketer.\nInformation om aktivitet i området kan inhämtas hos Svenska Modellraketklubben (SMRK) TEL 070 585 18 04 eller 070 916 34 31.",
+        "COM_EN": "The temporary danger area ESD982 Enköping is established for operations with unmanned rockets.\nInformation regarding activity within the area can be obtained from Svenska Modellraketklubben (SMRK) TEL +46 70 585 18 04 or +46 70 916 34 31",
+        "URL": "https://aro.lfv.se/content/eaip/AIRAC%20AIP%20AMDT%207-2026_2026_11_26/eSUP/AIP%20SUP%20235-2026_2026_12_19/ES-SUP-en-GB.html",
+        "COORD": "A circle with radius 1.1 NM centred on 594426N 0170730E",
+        "LOW_UOM": "",
+        "UP_UOM": "ft AMSL",
+        "name": "ENKÖPING",
+        "type": "REQ_AUTHORIZATION",
+        "reason": [
+          "OTHER"
+        ],
+        "comment": "Det tillfälliga farliga området ESD982 Enköping upprättas för verksamhet med obemannade raketer.\nInformation om aktivitet i området kan inhämtas hos Svenska Modellraketklubben (SMRK) TEL 070 585 18 04 eller 070 916 34 31.",
+        "validFrom": "2026-12-19T06:00Z",
+        "validTo": "2027-04-25T19:00Z",
+        "layer": {
+          "lower": "GND",
+          "upper": "4500",
           "uom": "ft AMSL",
           "lowerReference": "AGL",
           "upperReference": "AMSL"
@@ -8018,187 +5548,6 @@
         "comment": "TEMPORARY RESTRICTED AREA ESR668 STOCKHOLM CITY MITT IS \nESTABLISHED FOR AVIATION OPERATIONS IN A CIRCLE WITH RADIUS 1NM \nCENTERED ON 591947N 0180328E. WITHIN THIS AREA, ALL AIR TRAFFIC NOT \nPARTICIPATING IN THE ACTIVITY IS PROHIBITED. MILITARY FLIGHTS, \nPOLICE, AMBULANCE AND LIFE-SAVING OPERATIONS, THE COAST GUARD, \nSEARCH AND RESCUE (SAR) OPERATIONS, AND RESCUE SERVICES IN \nACCORDANCE WITH CIVIL PROTECTION ACT (2003:778), ALL OF THEM WHEN ON \nMISSION, AND TRAFFIC TO/FROM STOCKHOLM/BROMMA AD (ESSB) ARE EXEMPT \nFROM THE RESTRICTIONS AND MAY TRANSIT THE AREA UPON OBTAINING \nPERMISSION FROM STOCKHOLM/BROMMA ATS. OTHER TRAFFIC CAN APPLY FOR \nEXEMPTION BY THE POLICE AUTHORITY ON TEL +46 73 425 65 13.",
         "validFrom": "2026-12-10T13:00:00Z",
         "validTo": "2026-12-11T01:00:00Z",
-        "layer": {
-          "lower": "FL 0",
-          "upper": "FL 15",
-          "uom": "",
-          "lowerReference": "STD",
-          "upperReference": "STD"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "NOTAM.17562",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              15.6,
-              56.21669715
-            ],
-            [
-              15.60504473,
-              56.21693629
-            ],
-            [
-              15.60994452,
-              56.21764686
-            ],
-            [
-              15.61455857,
-              56.21880843
-            ],
-            [
-              15.61875427,
-              56.22038763
-            ],
-            [
-              15.62241098,
-              56.22233907
-            ],
-            [
-              15.62542352,
-              56.22460667
-            ],
-            [
-              15.62770516,
-              56.22712524
-            ],
-            [
-              15.62919016,
-              56.22982236
-            ],
-            [
-              15.62983564,
-              56.23262049
-            ],
-            [
-              15.62962285,
-              56.23543912
-            ],
-            [
-              15.62855772,
-              56.23819717
-            ],
-            [
-              15.62667073,
-              56.24081528
-            ],
-            [
-              15.62401603,
-              56.24321809
-            ],
-            [
-              15.6206699,
-              56.24533643
-            ],
-            [
-              15.61672859,
-              56.24710931
-            ],
-            [
-              15.61230551,
-              56.24848568
-            ],
-            [
-              15.607528,
-              56.24942589
-            ],
-            [
-              15.60253366,
-              56.24990286
-            ],
-            [
-              15.59746634,
-              56.24990286
-            ],
-            [
-              15.592472,
-              56.24942589
-            ],
-            [
-              15.58769449,
-              56.24848568
-            ],
-            [
-              15.58327141,
-              56.24710931
-            ],
-            [
-              15.5793301,
-              56.24533643
-            ],
-            [
-              15.57598397,
-              56.24321809
-            ],
-            [
-              15.57332927,
-              56.24081528
-            ],
-            [
-              15.57144228,
-              56.23819717
-            ],
-            [
-              15.57037715,
-              56.23543912
-            ],
-            [
-              15.57016436,
-              56.23262049
-            ],
-            [
-              15.57080984,
-              56.22982236
-            ],
-            [
-              15.57229484,
-              56.22712524
-            ],
-            [
-              15.57457648,
-              56.22460667
-            ],
-            [
-              15.57758902,
-              56.22233907
-            ],
-            [
-              15.58124573,
-              56.22038763
-            ],
-            [
-              15.58544143,
-              56.21880843
-            ],
-            [
-              15.59005548,
-              56.21764686
-            ],
-            [
-              15.59495527,
-              56.21693629
-            ],
-            [
-              15.6,
-              56.21669715
-            ]
-          ]
-        ]
-      },
-      "geometry_name": "GEOMETRY",
-      "properties": {
-        "name": "NOTAM ESSA-A1328/26 (TEMPORARY)",
-        "type": "REQ_AUTHORIZATION",
-        "reason": [
-          "OTHER"
-        ],
-        "comment": "TEMPORARY RESTRICTED AREA ESR300 MASTAD ESTABLISHED FOR MILITARY \nAVIATION OPERATIONS. AREA BOUNDED BY: 561414N 0153629E - 561414N \n0153654E - 561348N 0153720E - 561315N 0153708E - 561315N 0153622E - \n561340N 0153525E - 561409N 0153523E - 561412N 0153604E - 561414N \n0153629E. FLIGHT WI THE AREA PROHIBITED FOR ALL NON-PARTICIPATING \nACFT. AFTER CLEARANCE FROM RONNEBY ATS OR MALMO ACC THE FOLLOWING \nTFC ON MISSION IS EXEMPTED: MILITARY FLIGHTS, POLICE, AMBULANCE AND \nLIFE-SAVING OPERATIONS, COAST GUARD, SAR AND RESCUE SERVICES IN \nACCORDANCE WITH CIVIL PROTECTION ACT (2003:778).",
-        "validFrom": "2026-12-01T09:00:00Z",
-        "validTo": "2026-12-03T14:00:00Z",
         "layer": {
           "lower": "FL 0",
           "upper": "FL 15",
