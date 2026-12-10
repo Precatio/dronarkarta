@@ -2562,237 +2562,6 @@
           [
             [
               [
-                11.90222222,
-                57.69555556
-              ],
-              [
-                11.90666667,
-                57.69
-              ],
-              [
-                11.88444444,
-                57.68472222
-              ],
-              [
-                11.8825,
-                57.69027778
-              ],
-              [
-                11.90222222,
-                57.69555556
-              ]
-            ]
-          ]
-        ]
-      },
-      "geometry_name": "the_geom",
-      "properties": {
-        "NAME": "RÖDASTEN",
-        "ID": "ESR530_1",
-        "DESIG": "ESR530",
-        "LOWER": "SFC",
-        "UPPER": "1500",
-        "FROM": "2026-12-03T10:00Z",
-        "TO": "2026-12-04T17:00Z",
-        "SCHEDULE": "03 – 04 DEC 1000 – 1700",
-        "COM_SE": "Tillfälliga restriktionsområden kring Göteborg upprättas för militär flygverksamhet.\nInom områdena gäller förbud mot all luftfart som inte ingår i verksamheten.",
-        "COM_EN": "Temporary restricted areas near Gothenburg established for military aviation operations.\nFlight within the areas prohibited for all non-participating aircraft.",
-        "URL": "https://aro.lfv.se/content/eaip/AIRAC%20AIP%20AMDT%207-2026_2026_11_26/eSUP/AIP%20SUP%20223-2026_2026_11_30/ES-SUP-en-GB.html",
-        "COORD": "",
-        "LOW_UOM": "",
-        "UP_UOM": "ft AMSL",
-        "name": "RÖDASTEN",
-        "type": "REQ_AUTHORIZATION",
-        "reason": [
-          "OTHER"
-        ],
-        "comment": "Tillfälliga restriktionsområden kring Göteborg upprättas för militär flygverksamhet.\nInom områdena gäller förbud mot all luftfart som inte ingår i verksamheten.",
-        "validFrom": "2026-12-03T10:00Z",
-        "validTo": "2026-12-04T17:00Z",
-        "layer": {
-          "lower": "SFC",
-          "upper": "1500",
-          "uom": "ft AMSL",
-          "lowerReference": "AGL",
-          "upperReference": "AMSL"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "SUP.30",
-      "geometry": {
-        "type": "MultiPolygon",
-        "coordinates": [
-          [
-            [
-              [
-                11.95111111,
-                57.72361111
-              ],
-              [
-                11.96694444,
-                57.71833333
-              ],
-              [
-                11.97333333,
-                57.71361111
-              ],
-              [
-                11.95527778,
-                57.70138889
-              ],
-              [
-                11.92722222,
-                57.69777778
-              ],
-              [
-                11.92777778,
-                57.70444444
-              ],
-              [
-                11.94,
-                57.71138889
-              ],
-              [
-                11.95111111,
-                57.72361111
-              ]
-            ]
-          ]
-        ]
-      },
-      "geometry_name": "the_geom",
-      "properties": {
-        "NAME": "GÖTAVERKEN",
-        "ID": "ESR531_1",
-        "DESIG": "ESR531",
-        "LOWER": "SFC",
-        "UPPER": "1500",
-        "FROM": "2026-12-03T10:00Z",
-        "TO": "2026-12-05T16:00Z",
-        "SCHEDULE": "03 – 04 DEC 1000 – 1700\n05 DEC 0900 – 1600",
-        "COM_SE": "Tillfälliga restriktionsområden kring Göteborg upprättas för militär flygverksamhet.\nInom områdena gäller förbud mot all luftfart som inte ingår i verksamheten.",
-        "COM_EN": "Temporary restricted areas near Gothenburg established for military aviation operations.\nFlight within the areas prohibited for all non-participating aircraft.",
-        "URL": "https://aro.lfv.se/content/eaip/AIRAC%20AIP%20AMDT%207-2026_2026_11_26/eSUP/AIP%20SUP%20223-2026_2026_11_30/ES-SUP-en-GB.html",
-        "COORD": "",
-        "LOW_UOM": "",
-        "UP_UOM": "ft AMSL",
-        "name": "GÖTAVERKEN",
-        "type": "REQ_AUTHORIZATION",
-        "reason": [
-          "OTHER"
-        ],
-        "comment": "Tillfälliga restriktionsområden kring Göteborg upprättas för militär flygverksamhet.\nInom områdena gäller förbud mot all luftfart som inte ingår i verksamheten.",
-        "validFrom": "2026-12-03T10:00Z",
-        "validTo": "2026-12-05T16:00Z",
-        "layer": {
-          "lower": "SFC",
-          "upper": "1500",
-          "uom": "ft AMSL",
-          "lowerReference": "AGL",
-          "upperReference": "AMSL"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "SUP.31",
-      "geometry": {
-        "type": "MultiPolygon",
-        "coordinates": [
-          [
-            [
-              [
-                11.92916667,
-                57.73277778
-              ],
-              [
-                11.96888889,
-                57.74083333
-              ],
-              [
-                12.00583333,
-                57.73916667
-              ],
-              [
-                12.03777778,
-                57.73111111
-              ],
-              [
-                12.02722222,
-                57.71472222
-              ],
-              [
-                12.04888889,
-                57.70944444
-              ],
-              [
-                12.03638889,
-                57.675
-              ],
-              [
-                11.975,
-                57.67916667
-              ],
-              [
-                11.96583333,
-                57.67083333
-              ],
-              [
-                11.91166667,
-                57.69194444
-              ],
-              [
-                11.92916667,
-                57.73277778
-              ]
-            ]
-          ]
-        ]
-      },
-      "geometry_name": "the_geom",
-      "properties": {
-        "NAME": "GÖTEBORG",
-        "ID": "ESD625_1",
-        "DESIG": "ESD625",
-        "LOWER": "260",
-        "UPPER": "900",
-        "FROM": "2026-11-16T00:00Z",
-        "TO": "2027-05-31T23:59Z",
-        "SCHEDULE": "16 NOV 2026 – 31 MAY 2027",
-        "COM_SE": "Tillfälligt farligt område ESD625 Göteborg upprättas för polisiär UAS-verksamhet utom synhåll (BVLOS).\nInformation om verksamhetens status kan inhämtas av Polismyndigheten TEL 010 565 60 10.",
-        "COM_EN": "Temporary danger area ESD625 Göteborg established for police UAS operations beyond visual line of sight (BVLOS).\nInformation on the status of the activity can be obtained from the Police Authority TEL +46 10 565 60 10.",
-        "URL": "https://aro.lfv.se/content/eaip/AIRAC%20AIP%20AMDT%207-2026_2026_11_26/eSUP/AIP%20SUP%20222-2026_2026_11_16/ES-SUP-en-GB.html",
-        "COORD": "",
-        "LOW_UOM": "ft SFC",
-        "UP_UOM": "ft AMSL",
-        "name": "GÖTEBORG",
-        "type": "REQ_AUTHORIZATION",
-        "reason": [
-          "OTHER"
-        ],
-        "comment": "Tillfälligt farligt område ESD625 Göteborg upprättas för polisiär UAS-verksamhet utom synhåll (BVLOS).\nInformation om verksamhetens status kan inhämtas av Polismyndigheten TEL 010 565 60 10.",
-        "validFrom": "2026-11-16T00:00Z",
-        "validTo": "2027-05-31T23:59Z",
-        "layer": {
-          "lower": "260",
-          "upper": "900",
-          "uom": "ft AMSL",
-          "lowerReference": "AGL",
-          "upperReference": "AMSL"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "SUP.32",
-      "geometry": {
-        "type": "MultiPolygon",
-        "coordinates": [
-          [
-            [
-              [
                 17.25527778,
                 62.42361111
               ],
@@ -2963,7 +2732,7 @@
     },
     {
       "type": "Feature",
-      "id": "SUP.33",
+      "id": "SUP.30",
       "geometry": {
         "type": "MultiPolygon",
         "coordinates": [
@@ -3524,72 +3293,7 @@
     },
     {
       "type": "Feature",
-      "id": "SUP.34",
-      "geometry": {
-        "type": "MultiPolygon",
-        "coordinates": [
-          [
-            [
-              [
-                17.75,
-                56.45
-              ],
-              [
-                18.16666667,
-                56.18333333
-              ],
-              [
-                16.43333333,
-                55.25
-              ],
-              [
-                16,
-                55.5
-              ],
-              [
-                17.75,
-                56.45
-              ]
-            ]
-          ]
-        ]
-      },
-      "geometry_name": "the_geom",
-      "properties": {
-        "NAME": "FALKEN",
-        "ID": "ESD770_1",
-        "DESIG": "ESD770",
-        "LOWER": "SFC",
-        "UPPER": "FL170",
-        "FROM": "2026-11-30T07:00Z",
-        "TO": "2026-12-03T14:00Z",
-        "SCHEDULE": "30 NOV – 03 DEC 0700 – 1400",
-        "COM_SE": "Tillfälligt farligt område ESD770 Falken upprättas för militär verksamhet inklusive flygverksamhet.\nInformation om verksamhetens status kan lämnas av Malmö ACC.",
-        "COM_EN": "Temporary danger area ESD770 Falken established for military activities including aviation operations.\nInformation about the status of the activity can be obtained from Malmö ACC.",
-        "URL": "https://aro.lfv.se/content/eaip/AIRAC%20AIP%20AMDT%207-2026_2026_11_26/eSUP/AIP%20SUP%20227-2026_2026_11_30/ES-SUP-en-GB.html",
-        "COORD": "",
-        "LOW_UOM": "",
-        "UP_UOM": "",
-        "name": "FALKEN",
-        "type": "REQ_AUTHORIZATION",
-        "reason": [
-          "OTHER"
-        ],
-        "comment": "Tillfälligt farligt område ESD770 Falken upprättas för militär verksamhet inklusive flygverksamhet.\nInformation om verksamhetens status kan lämnas av Malmö ACC.",
-        "validFrom": "2026-11-30T07:00Z",
-        "validTo": "2026-12-03T14:00Z",
-        "layer": {
-          "lower": "SFC",
-          "upper": "FL170",
-          "uom": "ft AMSL",
-          "lowerReference": "AGL",
-          "upperReference": "AMSL"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "SUP.35",
+      "id": "SUP.31",
       "geometry": {
         "type": "MultiPolygon",
         "coordinates": [
@@ -4145,6 +3849,1233 @@
           "uom": "ft AMSL",
           "lowerReference": "AGL",
           "upperReference": "AMSL"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SUP.32",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                11.92916667,
+                57.73277778
+              ],
+              [
+                11.96888889,
+                57.74083333
+              ],
+              [
+                12.00583333,
+                57.73916667
+              ],
+              [
+                12.03777778,
+                57.73111111
+              ],
+              [
+                12.02722222,
+                57.71472222
+              ],
+              [
+                12.04888889,
+                57.70944444
+              ],
+              [
+                12.03638889,
+                57.675
+              ],
+              [
+                11.975,
+                57.67916667
+              ],
+              [
+                11.96583333,
+                57.67083333
+              ],
+              [
+                11.91166667,
+                57.69194444
+              ],
+              [
+                11.92916667,
+                57.73277778
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "NAME": "GÖTEBORG",
+        "ID": "ESD625_1",
+        "DESIG": "ESD625",
+        "LOWER": "260",
+        "UPPER": "900",
+        "FROM": "2026-11-16T00:00Z",
+        "TO": "2027-05-31T23:59Z",
+        "SCHEDULE": "16 NOV 2026 – 31 MAY 2027",
+        "COM_SE": "Tillfälligt farligt område ESD625 Göteborg upprättas för polisiär UAS-verksamhet utom synhåll (BVLOS) med särskilda villkor .\nUAS är utrustad med ADS-B IN och flyger upp till 400 ft AGL.",
+        "COM_EN": "Temporary danger area ESD625 Göteborg established for police UAS operations beyond visual line of sight (BVLOS) with special permission.\nUAS is equipped with ADS-B IN and operates at altitudes up to 400 ft AGL.",
+        "URL": "https://aro.lfv.se/content/eaip/AIRAC%20AIP%20AMDT%207-2026_2026_11_26/eSUP/AIP%20SUP%20236-2026_2026_12_10/ES-SUP-en-GB.html",
+        "COORD": "",
+        "LOW_UOM": "ft SFC",
+        "UP_UOM": "ft AMSL",
+        "name": "GÖTEBORG",
+        "type": "REQ_AUTHORIZATION",
+        "reason": [
+          "OTHER"
+        ],
+        "comment": "Tillfälligt farligt område ESD625 Göteborg upprättas för polisiär UAS-verksamhet utom synhåll (BVLOS) med särskilda villkor .\nUAS är utrustad med ADS-B IN och flyger upp till 400 ft AGL.",
+        "validFrom": "2026-11-16T00:00Z",
+        "validTo": "2027-05-31T23:59Z",
+        "layer": {
+          "lower": "260",
+          "upper": "900",
+          "uom": "ft AMSL",
+          "lowerReference": "AGL",
+          "upperReference": "AMSL"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SUP.33",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                13.86611111,
+                58.44888889
+              ],
+              [
+                13.92833333,
+                58.43916667
+              ],
+              [
+                13.905,
+                58.39722222
+              ],
+              [
+                13.965,
+                58.38777778
+              ],
+              [
+                13.81638889,
+                58.30833333
+              ],
+              [
+                13.79555556,
+                58.38166667
+              ],
+              [
+                13.78027778,
+                58.39333333
+              ],
+              [
+                13.81166667,
+                58.39305556
+              ],
+              [
+                13.82722222,
+                58.39861111
+              ],
+              [
+                13.82555556,
+                58.41833333
+              ],
+              [
+                13.85361111,
+                58.41527778
+              ],
+              [
+                13.86611111,
+                58.42138889
+              ],
+              [
+                13.86611111,
+                58.44888889
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "NAME": "SKÖVDE UAS",
+        "ID": "ESD867_1",
+        "DESIG": "ESD867",
+        "LOWER": "GND",
+        "UPPER": "1100",
+        "FROM": "2027-01-01T07:00Z",
+        "TO": "2027-12-31T21:30Z",
+        "SCHEDULE": "01 JAN 2027 – 31 DEC 2027, 0700 – 2130 (0600 – 2030)",
+        "COM_SE": "Tillfälligt farligt område ESD867 Skövde UAS upprättas för UAS som flyger utom synhåll (BVLOS) med särskilda villkor.\nUAS är utrustad med ADS-B IN och FLARM och flyger upp till 330 ft AGL.",
+        "COM_EN": "Temporary danger area ESD867 Skövde UAS established for UAS flying beyond visual line of sight (BVLOS) with special permission.\nUAS is equipped with ADS-B IN and FLARM and operates at altitudes up to 330 ft AGL.",
+        "URL": "https://aro.lfv.se/content/eaip/AIRAC%20AIP%20AMDT%207-2026_2026_11_26/eSUP/AIP%20SUP%20240-2026_2027_01_01/ES-SUP-en-GB.html",
+        "COORD": "",
+        "LOW_UOM": "",
+        "UP_UOM": "ft AMSL",
+        "name": "SKÖVDE UAS",
+        "type": "REQ_AUTHORIZATION",
+        "reason": [
+          "OTHER"
+        ],
+        "comment": "Tillfälligt farligt område ESD867 Skövde UAS upprättas för UAS som flyger utom synhåll (BVLOS) med särskilda villkor.\nUAS är utrustad med ADS-B IN och FLARM och flyger upp till 330 ft AGL.",
+        "validFrom": "2027-01-01T07:00Z",
+        "validTo": "2027-12-31T21:30Z",
+        "layer": {
+          "lower": "GND",
+          "upper": "1100",
+          "uom": "ft AMSL",
+          "lowerReference": "AGL",
+          "upperReference": "AMSL"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SUP.34",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                12.97805556,
+                57.77666667
+              ],
+              [
+                13.05555556,
+                57.74777778
+              ],
+              [
+                13.04472222,
+                57.69138889
+              ],
+              [
+                12.89361111,
+                57.68416667
+              ],
+              [
+                12.9725,
+                57.72027778
+              ],
+              [
+                12.97333333,
+                57.7225
+              ],
+              [
+                12.97333333,
+                57.725
+              ],
+              [
+                12.97222222,
+                57.72694444
+              ],
+              [
+                12.96805556,
+                57.72861111
+              ],
+              [
+                12.96472222,
+                57.72916667
+              ],
+              [
+                12.96,
+                57.72861111
+              ],
+              [
+                12.95694444,
+                57.72722222
+              ],
+              [
+                12.955,
+                57.72472222
+              ],
+              [
+                12.95555556,
+                57.72305556
+              ],
+              [
+                12.94,
+                57.71666667
+              ],
+              [
+                12.9275,
+                57.71916667
+              ],
+              [
+                12.90444444,
+                57.71583333
+              ],
+              [
+                12.92277778,
+                57.76777778
+              ],
+              [
+                12.97805556,
+                57.77666667
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "NAME": "BORÅS UAS",
+        "ID": "ESD866_1",
+        "DESIG": "ESD866",
+        "LOWER": "GND",
+        "UPPER": "1300",
+        "FROM": "2027-01-01T07:00Z",
+        "TO": "2027-12-31T21:30Z",
+        "SCHEDULE": "01 JAN 2027 – 31 DEC 2027, 0700 – 2130 (0600 – 2030)",
+        "COM_SE": "Tillfälligt farligt område ESD866 Borås UAS upprättas för UAS som flyger utom synhåll (BVLOS) med särskilda villkor.\nUAS är utrustad med ADS-B IN och FLARM och flyger upp till 330 ft AGL.",
+        "COM_EN": "Temporary danger area ESD866 Borås UAS established for UAS flying beyond visual line of sight (BVLOS) with special permission.\nUAS is equipped with ADS-B IN and FLARM and operates at altitudes up to 330 ft AGL.",
+        "URL": "https://aro.lfv.se/content/eaip/AIRAC%20AIP%20AMDT%207-2026_2026_11_26/eSUP/AIP%20SUP%20241-2026_2027_01_01/ES-SUP-en-GB.html",
+        "COORD": "",
+        "LOW_UOM": "",
+        "UP_UOM": "ft AMSL",
+        "name": "BORÅS UAS",
+        "type": "REQ_AUTHORIZATION",
+        "reason": [
+          "OTHER"
+        ],
+        "comment": "Tillfälligt farligt område ESD866 Borås UAS upprättas för UAS som flyger utom synhåll (BVLOS) med särskilda villkor.\nUAS är utrustad med ADS-B IN och FLARM och flyger upp till 330 ft AGL.",
+        "validFrom": "2027-01-01T07:00Z",
+        "validTo": "2027-12-31T21:30Z",
+        "layer": {
+          "lower": "GND",
+          "upper": "1300",
+          "uom": "ft AMSL",
+          "lowerReference": "AGL",
+          "upperReference": "AMSL"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SUP.35",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                11.975,
+                57.67916667
+              ],
+              [
+                12.09722222,
+                57.67083333
+              ],
+              [
+                12.08305556,
+                57.58027778
+              ],
+              [
+                11.95111111,
+                57.57972222
+              ],
+              [
+                11.89805556,
+                57.62694444
+              ],
+              [
+                11.915,
+                57.62638889
+              ],
+              [
+                11.975,
+                57.67916667
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "NAME": "MÖLNDAL UAS",
+        "ID": "ESD868_1",
+        "DESIG": "ESD868",
+        "LOWER": "GND",
+        "UPPER": "800",
+        "FROM": "2027-01-01T07:00Z",
+        "TO": "2027-12-31T21:30Z",
+        "SCHEDULE": "01 JAN 2027 – 31 DEC 2027, 0700 – 2130 (0600 – 2030)",
+        "COM_SE": "Tillfälligt farligt område ESD868 Mölndal UAS upprättas för UAS som flyger utom synhåll (BVLOS) med särskilda villkor.\nUAS är utrustad med ADS-B IN och FLARM och flyger upp till 330 ft AGL.",
+        "COM_EN": "Temporary danger area ESD868 MÖLNDAL established for UAS flying beyond visual line of sight (BVLOS) with special permission.\nUAS is equipped with ADS-B IN and FLARM and operates at altitudes up to 330 ft AGL.",
+        "URL": "https://aro.lfv.se/content/eaip/AIRAC%20AIP%20AMDT%207-2026_2026_11_26/eSUP/AIP%20SUP%20242-2026_2027_01_01/ES-SUP-en-GB.html",
+        "COORD": "",
+        "LOW_UOM": "",
+        "UP_UOM": "ft AMSL",
+        "name": "MÖLNDAL UAS",
+        "type": "REQ_AUTHORIZATION",
+        "reason": [
+          "OTHER"
+        ],
+        "comment": "Tillfälligt farligt område ESD868 Mölndal UAS upprättas för UAS som flyger utom synhåll (BVLOS) med särskilda villkor.\nUAS är utrustad med ADS-B IN och FLARM och flyger upp till 330 ft AGL.",
+        "validFrom": "2027-01-01T07:00Z",
+        "validTo": "2027-12-31T21:30Z",
+        "layer": {
+          "lower": "GND",
+          "upper": "800",
+          "uom": "ft AMSL",
+          "lowerReference": "AGL",
+          "upperReference": "AMSL"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SUP.36",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                11.99333333,
+                58.40305556
+              ],
+              [
+                12.04027778,
+                58.32833333
+              ],
+              [
+                11.98666667,
+                58.29083333
+              ],
+              [
+                11.85027778,
+                58.28666667
+              ],
+              [
+                11.79388889,
+                58.34888889
+              ],
+              [
+                11.81555556,
+                58.36055556
+              ],
+              [
+                11.85333333,
+                58.37472222
+              ],
+              [
+                11.99333333,
+                58.40305556
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "NAME": "UDDEVALLA UAS",
+        "ID": "ESD824_3",
+        "DESIG": "ESD824",
+        "LOWER": "GND",
+        "UPPER": "800",
+        "FROM": "2027-01-01T07:00Z",
+        "TO": "2027-12-31T21:30Z",
+        "SCHEDULE": "01 JAN 2027 – 31 DEC 2027, 0700 – 2130 (0600 – 2030)",
+        "COM_SE": "Tillfälligt farligt område ESD824 Uddevalla UAS upprättas för UAS som flyger utom synhåll (BVLOS) med särskilda villkor.\nUAS är utrustad med ADS-B IN och FLARM och flyger upp till 330 ft AGL.",
+        "COM_EN": "Temporary danger area ESD824 Uddevalla UAS established for UAS flying beyond visual line of sight (BVLOS) with special permission.\nUAS is equipped with ADS-B IN and FLARM and operates at altitudes up to 330 ft AGL.",
+        "URL": "https://aro.lfv.se/content/eaip/AIRAC%20AIP%20AMDT%207-2026_2026_11_26/eSUP/AIP%20SUP%20243-2026_2027_01_01/ES-SUP-en-GB.html",
+        "COORD": "",
+        "LOW_UOM": "",
+        "UP_UOM": "ft AMSL",
+        "name": "UDDEVALLA UAS",
+        "type": "REQ_AUTHORIZATION",
+        "reason": [
+          "OTHER"
+        ],
+        "comment": "Tillfälligt farligt område ESD824 Uddevalla UAS upprättas för UAS som flyger utom synhåll (BVLOS) med särskilda villkor.\nUAS är utrustad med ADS-B IN och FLARM och flyger upp till 330 ft AGL.",
+        "validFrom": "2027-01-01T07:00Z",
+        "validTo": "2027-12-31T21:30Z",
+        "layer": {
+          "lower": "GND",
+          "upper": "800",
+          "uom": "ft AMSL",
+          "lowerReference": "AGL",
+          "upperReference": "AMSL"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SUP.37",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                18.24472222,
+                59.25694444
+              ],
+              [
+                18.24805556,
+                59.21888889
+              ],
+              [
+                18.14111111,
+                59.24
+              ],
+              [
+                18.16333333,
+                59.24944444
+              ],
+              [
+                18.24472222,
+                59.25694444
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "NAME": "BOLLMORA UAS",
+        "ID": "ESD892_2",
+        "DESIG": "ESD892",
+        "LOWER": "GND",
+        "UPPER": "600",
+        "FROM": "2027-01-01T07:00Z",
+        "TO": "2027-12-31T21:30Z",
+        "SCHEDULE": "01 JAN 2027 – 31 DEC 2027, 0700 – 2130 (0600 – 2030)",
+        "COM_SE": "Tillfälliga farliga områden kring Farsta upprättas för UAS som flyger utom synhåll (BVLOS) med särskilda villkor.\nUAS är utrustad med ADS-B IN och FLARM och flyger upp till 330 ft AGL.",
+        "COM_EN": "Temporary danger areas near Farsta established for UAS flying beyond visual line of sight (BVLOS) with special permission.\nUAS is equipped with ADS-B IN and FLARM and operates at altitudes up to 330 ft AGL.",
+        "URL": "https://aro.lfv.se/content/eaip/AIRAC%20AIP%20AMDT%207-2026_2026_11_26/eSUP/AIP%20SUP%20244-2026_2027_01_01/ES-SUP-en-GB.html",
+        "COORD": "",
+        "LOW_UOM": "",
+        "UP_UOM": "ft AMSL",
+        "name": "BOLLMORA UAS",
+        "type": "REQ_AUTHORIZATION",
+        "reason": [
+          "OTHER"
+        ],
+        "comment": "Tillfälliga farliga områden kring Farsta upprättas för UAS som flyger utom synhåll (BVLOS) med särskilda villkor.\nUAS är utrustad med ADS-B IN och FLARM och flyger upp till 330 ft AGL.",
+        "validFrom": "2027-01-01T07:00Z",
+        "validTo": "2027-12-31T21:30Z",
+        "layer": {
+          "lower": "GND",
+          "upper": "600",
+          "uom": "ft AMSL",
+          "lowerReference": "AGL",
+          "upperReference": "AMSL"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SUP.38",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                18.04805556,
+                59.24944444
+              ],
+              [
+                18.16333333,
+                59.24944444
+              ],
+              [
+                18.09027778,
+                59.21805556
+              ],
+              [
+                18.04805556,
+                59.24944444
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "NAME": "FARSTA UAS",
+        "ID": "ESD891_2",
+        "DESIG": "ESD891",
+        "LOWER": "GND",
+        "UPPER": "600",
+        "FROM": "2027-01-01T07:00Z",
+        "TO": "2027-12-31T21:30Z",
+        "SCHEDULE": "01 JAN 2027 – 31 DEC 2027, 0700 – 2130 (0600 – 2030)",
+        "COM_SE": "Tillfälliga farliga områden kring Farsta upprättas för UAS som flyger utom synhåll (BVLOS) med särskilda villkor.\nUAS är utrustad med ADS-B IN och FLARM och flyger upp till 330 ft AGL.",
+        "COM_EN": "Temporary danger areas near Farsta established for UAS flying beyond visual line of sight (BVLOS) with special permission.\nUAS is equipped with ADS-B IN and FLARM and operates at altitudes up to 330 ft AGL.",
+        "URL": "https://aro.lfv.se/content/eaip/AIRAC%20AIP%20AMDT%207-2026_2026_11_26/eSUP/AIP%20SUP%20244-2026_2027_01_01/ES-SUP-en-GB.html",
+        "COORD": "",
+        "LOW_UOM": "",
+        "UP_UOM": "ft AMSL",
+        "name": "FARSTA UAS",
+        "type": "REQ_AUTHORIZATION",
+        "reason": [
+          "OTHER"
+        ],
+        "comment": "Tillfälliga farliga områden kring Farsta upprättas för UAS som flyger utom synhåll (BVLOS) med särskilda villkor.\nUAS är utrustad med ADS-B IN och FLARM och flyger upp till 330 ft AGL.",
+        "validFrom": "2027-01-01T07:00Z",
+        "validTo": "2027-12-31T21:30Z",
+        "layer": {
+          "lower": "GND",
+          "upper": "600",
+          "uom": "ft AMSL",
+          "lowerReference": "AGL",
+          "upperReference": "AMSL"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SUP.39",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                17.99388889,
+                59.24944444
+              ],
+              [
+                18.04805556,
+                59.24944444
+              ],
+              [
+                18.09027778,
+                59.21805556
+              ],
+              [
+                18.05333333,
+                59.20222222
+              ],
+              [
+                17.99416667,
+                59.22416667
+              ],
+              [
+                17.99388889,
+                59.24944444
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "NAME": "SJÖDALEN UAS",
+        "ID": "ESD895_2",
+        "DESIG": "ESD895",
+        "LOWER": "GND",
+        "UPPER": "600",
+        "FROM": "2027-01-01T07:00Z",
+        "TO": "2027-12-31T21:30Z",
+        "SCHEDULE": "01 JAN 2027 – 31 DEC 2027, 0700 – 2130 (0600 – 2030)",
+        "COM_SE": "Tillfälliga farliga områden kring Farsta upprättas för UAS som flyger utom synhåll (BVLOS) med särskilda villkor.\nUAS är utrustad med ADS-B IN och FLARM och flyger upp till 330 ft AGL.",
+        "COM_EN": "Temporary danger areas near Farsta established for UAS flying beyond visual line of sight (BVLOS) with special permission.\nUAS is equipped with ADS-B IN and FLARM and operates at altitudes up to 330 ft AGL.",
+        "URL": "https://aro.lfv.se/content/eaip/AIRAC%20AIP%20AMDT%207-2026_2026_11_26/eSUP/AIP%20SUP%20244-2026_2027_01_01/ES-SUP-en-GB.html",
+        "COORD": "",
+        "LOW_UOM": "",
+        "UP_UOM": "ft AMSL",
+        "name": "SJÖDALEN UAS",
+        "type": "REQ_AUTHORIZATION",
+        "reason": [
+          "OTHER"
+        ],
+        "comment": "Tillfälliga farliga områden kring Farsta upprättas för UAS som flyger utom synhåll (BVLOS) med särskilda villkor.\nUAS är utrustad med ADS-B IN och FLARM och flyger upp till 330 ft AGL.",
+        "validFrom": "2027-01-01T07:00Z",
+        "validTo": "2027-12-31T21:30Z",
+        "layer": {
+          "lower": "GND",
+          "upper": "600",
+          "uom": "ft AMSL",
+          "lowerReference": "AGL",
+          "upperReference": "AMSL"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SUP.40",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                18.14111111,
+                59.24
+              ],
+              [
+                18.24805556,
+                59.21888889
+              ],
+              [
+                18.21194444,
+                59.18416667
+              ],
+              [
+                18.1075,
+                59.22555556
+              ],
+              [
+                18.14111111,
+                59.24
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "NAME": "SKOGÅS UAS",
+        "ID": "ESD893_2",
+        "DESIG": "ESD893",
+        "LOWER": "GND",
+        "UPPER": "600",
+        "FROM": "2027-01-01T07:00Z",
+        "TO": "2027-12-31T21:30Z",
+        "SCHEDULE": "01 JAN 2027 – 31 DEC 2027, 0700 – 2130 (0600 – 2030)",
+        "COM_SE": "Tillfälliga farliga områden kring Farsta upprättas för UAS som flyger utom synhåll (BVLOS) med särskilda villkor.\nUAS är utrustad med ADS-B IN och FLARM och flyger upp till 330 ft AGL.",
+        "COM_EN": "Temporary danger areas near Farsta established for UAS flying beyond visual line of sight (BVLOS) with special permission.\nUAS is equipped with ADS-B IN and FLARM and operates at altitudes up to 330 ft AGL.",
+        "URL": "https://aro.lfv.se/content/eaip/AIRAC%20AIP%20AMDT%207-2026_2026_11_26/eSUP/AIP%20SUP%20244-2026_2027_01_01/ES-SUP-en-GB.html",
+        "COORD": "",
+        "LOW_UOM": "",
+        "UP_UOM": "ft AMSL",
+        "name": "SKOGÅS UAS",
+        "type": "REQ_AUTHORIZATION",
+        "reason": [
+          "OTHER"
+        ],
+        "comment": "Tillfälliga farliga områden kring Farsta upprättas för UAS som flyger utom synhåll (BVLOS) med särskilda villkor.\nUAS är utrustad med ADS-B IN och FLARM och flyger upp till 330 ft AGL.",
+        "validFrom": "2027-01-01T07:00Z",
+        "validTo": "2027-12-31T21:30Z",
+        "layer": {
+          "lower": "GND",
+          "upper": "600",
+          "uom": "ft AMSL",
+          "lowerReference": "AGL",
+          "upperReference": "AMSL"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SUP.41",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                18.1075,
+                59.22555556
+              ],
+              [
+                18.21194444,
+                59.18416667
+              ],
+              [
+                18.13361111,
+                59.1725
+              ],
+              [
+                18.05333333,
+                59.20222222
+              ],
+              [
+                18.1075,
+                59.22555556
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "NAME": "VEGA UAS",
+        "ID": "ESD894_2",
+        "DESIG": "ESD894",
+        "LOWER": "GND",
+        "UPPER": "600",
+        "FROM": "2027-01-01T07:00Z",
+        "TO": "2027-12-31T21:30Z",
+        "SCHEDULE": "01 JAN 2027 – 31 DEC 2027, 0700 – 2130 (0600 – 2030)",
+        "COM_SE": "Tillfälliga farliga områden kring Farsta upprättas för UAS som flyger utom synhåll (BVLOS) med särskilda villkor.\nUAS är utrustad med ADS-B IN och FLARM och flyger upp till 330 ft AGL.",
+        "COM_EN": "Temporary danger areas near Farsta established for UAS flying beyond visual line of sight (BVLOS) with special permission.\nUAS is equipped with ADS-B IN and FLARM and operates at altitudes up to 330 ft AGL.",
+        "URL": "https://aro.lfv.se/content/eaip/AIRAC%20AIP%20AMDT%207-2026_2026_11_26/eSUP/AIP%20SUP%20244-2026_2027_01_01/ES-SUP-en-GB.html",
+        "COORD": "",
+        "LOW_UOM": "",
+        "UP_UOM": "ft AMSL",
+        "name": "VEGA UAS",
+        "type": "REQ_AUTHORIZATION",
+        "reason": [
+          "OTHER"
+        ],
+        "comment": "Tillfälliga farliga områden kring Farsta upprättas för UAS som flyger utom synhåll (BVLOS) med särskilda villkor.\nUAS är utrustad med ADS-B IN och FLARM och flyger upp till 330 ft AGL.",
+        "validFrom": "2027-01-01T07:00Z",
+        "validTo": "2027-12-31T21:30Z",
+        "layer": {
+          "lower": "GND",
+          "upper": "600",
+          "uom": "ft AMSL",
+          "lowerReference": "AGL",
+          "upperReference": "AMSL"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NOTAM.17936",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              12.61667,
+              58.28365246
+            ],
+            [
+              12.63206683,
+              58.28389895
+            ],
+            [
+              12.64740702,
+              58.28463752
+            ],
+            [
+              12.66263415,
+              58.28586544
+            ],
+            [
+              12.67769217,
+              58.28757822
+            ],
+            [
+              12.69252565,
+              58.28976953
+            ],
+            [
+              12.70707997,
+              58.29243131
+            ],
+            [
+              12.72130148,
+              58.29555377
+            ],
+            [
+              12.73513773,
+              58.29912542
+            ],
+            [
+              12.74853764,
+              58.30313309
+            ],
+            [
+              12.7614517,
+              58.30756202
+            ],
+            [
+              12.77383213,
+              58.3123959
+            ],
+            [
+              12.78563306,
+              58.31761689
+            ],
+            [
+              12.79681069,
+              58.32320575
+            ],
+            [
+              12.80732349,
+              58.32914184
+            ],
+            [
+              12.8171323,
+              58.33540326
+            ],
+            [
+              12.8262005,
+              58.34196688
+            ],
+            [
+              12.83449418,
+              58.34880844
+            ],
+            [
+              12.8419822,
+              58.35590265
+            ],
+            [
+              12.84863636,
+              58.36322324
+            ],
+            [
+              12.85443151,
+              58.37074314
+            ],
+            [
+              12.85934563,
+              58.37843446
+            ],
+            [
+              12.86335993,
+              58.38626872
+            ],
+            [
+              12.8664589,
+              58.39421684
+            ],
+            [
+              12.86863043,
+              58.40224933
+            ],
+            [
+              12.86986581,
+              58.41033635
+            ],
+            [
+              12.87015982,
+              58.41844784
+            ],
+            [
+              12.8695107,
+              58.42655364
+            ],
+            [
+              12.86792023,
+              58.43462358
+            ],
+            [
+              12.86539368,
+              58.44262761
+            ],
+            [
+              12.86193984,
+              58.45053588
+            ],
+            [
+              12.85757097,
+              58.45831892
+            ],
+            [
+              12.85230277,
+              58.46594767
+            ],
+            [
+              12.84615434,
+              58.47339365
+            ],
+            [
+              12.8391481,
+              58.48062903
+            ],
+            [
+              12.83130973,
+              58.48762676
+            ],
+            [
+              12.82266808,
+              58.49436066
+            ],
+            [
+              12.81325503,
+              58.50080552
+            ],
+            [
+              12.80310543,
+              58.50693721
+            ],
+            [
+              12.79225694,
+              58.51273274
+            ],
+            [
+              12.78074991,
+              58.51817038
+            ],
+            [
+              12.76862721,
+              58.52322973
+            ],
+            [
+              12.75593408,
+              58.52789182
+            ],
+            [
+              12.74271796,
+              58.53213913
+            ],
+            [
+              12.72902831,
+              58.53595571
+            ],
+            [
+              12.71491641,
+              58.53932722
+            ],
+            [
+              12.70043521,
+              58.54224099
+            ],
+            [
+              12.68563905,
+              58.54468607
+            ],
+            [
+              12.67058351,
+              58.54665326
+            ],
+            [
+              12.65532518,
+              58.54813516
+            ],
+            [
+              12.63992143,
+              58.54912621
+            ],
+            [
+              12.62443021,
+              58.54962266
+            ],
+            [
+              12.60890979,
+              58.54962266
+            ],
+            [
+              12.59341857,
+              58.54912621
+            ],
+            [
+              12.57801482,
+              58.54813516
+            ],
+            [
+              12.56275649,
+              58.54665326
+            ],
+            [
+              12.54770095,
+              58.54468607
+            ],
+            [
+              12.53290479,
+              58.54224099
+            ],
+            [
+              12.51842359,
+              58.53932722
+            ],
+            [
+              12.50431169,
+              58.53595571
+            ],
+            [
+              12.49062204,
+              58.53213913
+            ],
+            [
+              12.47740592,
+              58.52789182
+            ],
+            [
+              12.46471279,
+              58.52322973
+            ],
+            [
+              12.45259009,
+              58.51817038
+            ],
+            [
+              12.44108306,
+              58.51273274
+            ],
+            [
+              12.43023457,
+              58.50693721
+            ],
+            [
+              12.42008497,
+              58.50080552
+            ],
+            [
+              12.41067192,
+              58.49436066
+            ],
+            [
+              12.40203027,
+              58.48762676
+            ],
+            [
+              12.3941919,
+              58.48062903
+            ],
+            [
+              12.38718566,
+              58.47339365
+            ],
+            [
+              12.38103723,
+              58.46594767
+            ],
+            [
+              12.37576903,
+              58.45831892
+            ],
+            [
+              12.37140016,
+              58.45053588
+            ],
+            [
+              12.36794632,
+              58.44262761
+            ],
+            [
+              12.36541977,
+              58.43462358
+            ],
+            [
+              12.3638293,
+              58.42655364
+            ],
+            [
+              12.36318018,
+              58.41844784
+            ],
+            [
+              12.36347419,
+              58.41033635
+            ],
+            [
+              12.36470957,
+              58.40224933
+            ],
+            [
+              12.3668811,
+              58.39421684
+            ],
+            [
+              12.36998007,
+              58.38626872
+            ],
+            [
+              12.37399437,
+              58.37843446
+            ],
+            [
+              12.37890849,
+              58.37074314
+            ],
+            [
+              12.38470364,
+              58.36322324
+            ],
+            [
+              12.3913578,
+              58.35590265
+            ],
+            [
+              12.39884582,
+              58.34880844
+            ],
+            [
+              12.4071395,
+              58.34196688
+            ],
+            [
+              12.4162077,
+              58.33540326
+            ],
+            [
+              12.42601651,
+              58.32914184
+            ],
+            [
+              12.43652931,
+              58.32320575
+            ],
+            [
+              12.44770694,
+              58.31761689
+            ],
+            [
+              12.45950787,
+              58.3123959
+            ],
+            [
+              12.4718883,
+              58.30756202
+            ],
+            [
+              12.48480236,
+              58.30313309
+            ],
+            [
+              12.49820227,
+              58.29912542
+            ],
+            [
+              12.51203852,
+              58.29555377
+            ],
+            [
+              12.52626003,
+              58.29243131
+            ],
+            [
+              12.54081435,
+              58.28976953
+            ],
+            [
+              12.55564783,
+              58.28757822
+            ],
+            [
+              12.57070585,
+              58.28586544
+            ],
+            [
+              12.58593298,
+              58.28463752
+            ],
+            [
+              12.60127317,
+              58.28389895
+            ],
+            [
+              12.61667,
+              58.28365246
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "GEOMETRY",
+      "properties": {
+        "name": "NOTAM ESSA-B4056/26 (TEMPORARY)",
+        "type": "REQ_AUTHORIZATION",
+        "reason": [
+          "OTHER"
+        ],
+        "comment": "TEMPORARY RESTRICTED AREA ESR599 VANERSNAS IS ESTABLISHED FOR \nMILITARY AVIATION OPERATIONS. FLIGHT WITHIN THE AREA PROHIBITED FOR \nALL NON-PARTICIPATING AIRCRAFT. MILITARY FLIGHTS, POLICE, AMBULANCE \nAND LIFE-SAVING OPERATIONS, THE COAST GUARD, SEARCH AND RESCUE (SAR) \nOPERATIONS, AND RESCUE SERVICES IN ACCORDANCE WITH CIVIL PROTECTION \nACT (2003:778), ALL OF THEM WHEN ON MISSION, ARE EXEMPT FROM THE \nRESTRICTIONS AND MAY TRANSIT THE AREA UPON OBTAINING PERMISSION FROM \nSATENAS ATS, STALLBACKA ATS OR LANDVETTER ATS.AREA BOUNDED BY:\n583058N 0124050E - 582758N 0123750E - 582158N 0124450E - 581817N \n0123248E - 582231N 0122924E - 582412N 0122617E - 583058N 0124050E",
+        "validFrom": "2026-12-11T00:00:00Z",
+        "validTo": "2027-03-12T23:59:00Z",
+        "layer": {
+          "lower": "FL 0",
+          "upper": "FL 45",
+          "uom": "",
+          "lowerReference": "STD",
+          "upperReference": "STD"
         }
       }
     },
