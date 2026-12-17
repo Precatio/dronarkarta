@@ -348,7 +348,7 @@
       "geometry_name": "the_geom",
       "properties": {
         "NAME": "ICARUS",
-        "ID": "ESD311_3",
+        "ID": "ESD311_1",
         "DESIG": "ESD311",
         "LOWER": "FL520",
         "UPPER": "FL660",
@@ -413,7 +413,7 @@
       "geometry_name": "the_geom",
       "properties": {
         "NAME": "ARGUS",
-        "ID": "ESD309_2",
+        "ID": "ESD309_1",
         "DESIG": "ESD309",
         "LOWER": "FL520",
         "UPPER": "FL660",
@@ -2210,111 +2210,6 @@
           [
             [
               [
-                17.64666667,
-                59.22944444
-              ],
-              [
-                17.65916667,
-                59.22305556
-              ],
-              [
-                17.68222222,
-                59.20527778
-              ],
-              [
-                17.7,
-                59.17888889
-              ],
-              [
-                17.68638889,
-                59.18083333
-              ],
-              [
-                17.67833333,
-                59.18055556
-              ],
-              [
-                17.66583333,
-                59.17861111
-              ],
-              [
-                17.655,
-                59.17444444
-              ],
-              [
-                17.64944444,
-                59.16805556
-              ],
-              [
-                17.64833333,
-                59.16472222
-              ],
-              [
-                17.60361111,
-                59.16638889
-              ],
-              [
-                17.59361111,
-                59.17472222
-              ],
-              [
-                17.54861111,
-                59.18472222
-              ],
-              [
-                17.58083333,
-                59.21722222
-              ],
-              [
-                17.64666667,
-                59.22944444
-              ]
-            ]
-          ]
-        ]
-      },
-      "geometry_name": "the_geom",
-      "properties": {
-        "NAME": "SÖDERTÄLJE",
-        "ID": "ESD624_1",
-        "DESIG": "ESD624",
-        "LOWER": "260",
-        "UPPER": "800",
-        "FROM": "2026-10-19T00:00Z",
-        "TO": "2027-05-31T23:59Z",
-        "SCHEDULE": "19 OCT 2026 – 31 MAY 2027",
-        "COM_SE": "Tillfälligt farligt område ESD624 Södertälje upprättas för polisiär flygverksamhet med UAS. Information om verksamheten kan ges av Polismyndigheten, TEL 070 262 34 87 eller VHF 123.450. Befälhavare bör innan inträde i det farliga området samve",
-        "COM_EN": "Temporary danger area ESD624 Södertälje established for police aviation operations with UAS. Information about the operations obtainable from the Police Authority, TEL +46 70 262 34 87 or VHF 123.450. The pilot-in-command should coordinate the flight w",
-        "URL": "https://aro.lfv.se/content/eaip/AIRAC%20AIP%20AMDT%207-2026_2026_11_26/eSUP/AIP%20SUP%20196-2026_2026_10_19/ES-SUP-en-GB.html",
-        "COORD": "",
-        "LOW_UOM": "ft SFC",
-        "UP_UOM": "ft AMSL",
-        "name": "SÖDERTÄLJE",
-        "type": "REQ_AUTHORIZATION",
-        "reason": [
-          "OTHER"
-        ],
-        "comment": "Tillfälligt farligt område ESD624 Södertälje upprättas för polisiär flygverksamhet med UAS. Information om verksamheten kan ges av Polismyndigheten, TEL 070 262 34 87 eller VHF 123.450. Befälhavare bör innan inträde i det farliga området samve",
-        "validFrom": "2026-10-19T00:00Z",
-        "validTo": "2027-05-31T23:59Z",
-        "layer": {
-          "lower": "260",
-          "upper": "800",
-          "uom": "ft AMSL",
-          "lowerReference": "AGL",
-          "upperReference": "AMSL"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "SUP.26",
-      "geometry": {
-        "type": "MultiPolygon",
-        "coordinates": [
-          [
-            [
-              [
                 12.24833333,
                 59.17
               ],
@@ -2385,177 +2280,7 @@
     },
     {
       "type": "Feature",
-      "id": "SUP.27",
-      "geometry": {
-        "type": "MultiPolygon",
-        "coordinates": [
-          [
-            [
-              [
-                20.27222222,
-                67.85277778
-              ],
-              [
-                20.36138889,
-                67.8425
-              ],
-              [
-                20.28083333,
-                67.8
-              ],
-              [
-                20.05194444,
-                67.77583333
-              ],
-              [
-                20.07861111,
-                67.81222222
-              ],
-              [
-                20.28472222,
-                67.83138889
-              ],
-              [
-                20.2925,
-                67.84111111
-              ],
-              [
-                20.26916667,
-                67.84472222
-              ],
-              [
-                20.27222222,
-                67.85277778
-              ]
-            ]
-          ]
-        ]
-      },
-      "geometry_name": "the_geom",
-      "properties": {
-        "NAME": "KIRUNAVAARA",
-        "ID": "ESR961_1",
-        "DESIG": "ESR961",
-        "LOWER": "GND",
-        "UPPER": "3200",
-        "FROM": "2026-11-30T07:00Z",
-        "TO": "2026-12-11T17:00Z",
-        "SCHEDULE": "30 NOV – 11 DEC, MON – FRI 0700 – 1700",
-        "COM_SE": "Tillfälligt farligt område ESD960 Laukkujärvi upprättas för UAS som flyger utom synhåll (BVLOS) med särskilda villkor samt tillfälligt restriktionsområde ESR961 Kirunavaara upprättas för flygverksamhet.",
-        "COM_EN": "Temporary danger area ESD960 Laukkujärvi established for UAS flying beyond visual line of sight (BVLOS) with special permission and temporary restricted area ESR961 Kirunavaara established for aviation operations.",
-        "URL": "https://aro.lfv.se/content/eaip/AIRAC%20AIP%20AMDT%207-2026_2026_11_26/eSUP/AIP%20SUP%20224-2026_2026_11_30/ES-SUP-en-GB.html",
-        "COORD": "",
-        "LOW_UOM": "",
-        "UP_UOM": "ft AMSL",
-        "name": "KIRUNAVAARA",
-        "type": "REQ_AUTHORIZATION",
-        "reason": [
-          "OTHER"
-        ],
-        "comment": "Tillfälligt farligt område ESD960 Laukkujärvi upprättas för UAS som flyger utom synhåll (BVLOS) med särskilda villkor samt tillfälligt restriktionsområde ESR961 Kirunavaara upprättas för flygverksamhet.",
-        "validFrom": "2026-11-30T07:00Z",
-        "validTo": "2026-12-11T17:00Z",
-        "layer": {
-          "lower": "GND",
-          "upper": "3200",
-          "uom": "ft AMSL",
-          "lowerReference": "AGL",
-          "upperReference": "AMSL"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "SUP.28",
-      "geometry": {
-        "type": "MultiPolygon",
-        "coordinates": [
-          [
-            [
-              [
-                18.55,
-                67.88666667
-              ],
-              [
-                19.00805556,
-                67.865
-              ],
-              [
-                19.40138889,
-                67.87222222
-              ],
-              [
-                19.82805556,
-                67.82361111
-              ],
-              [
-                20.07861111,
-                67.81222222
-              ],
-              [
-                20.05194444,
-                67.77583333
-              ],
-              [
-                19.80861111,
-                67.77666667
-              ],
-              [
-                19.39555556,
-                67.84333333
-              ],
-              [
-                19.00888889,
-                67.83444444
-              ],
-              [
-                18.5425,
-                67.85333333
-              ],
-              [
-                18.55,
-                67.88666667
-              ]
-            ]
-          ]
-        ]
-      },
-      "geometry_name": "the_geom",
-      "properties": {
-        "NAME": "LAUKKUJÄRVI",
-        "ID": "ESD960_1",
-        "DESIG": "ESD960",
-        "LOWER": "GND",
-        "UPPER": "2900",
-        "FROM": "2026-11-30T07:00Z",
-        "TO": "2026-12-11T17:00Z",
-        "SCHEDULE": "30 NOV – 11 DEC, MON – FRI 0700 – 1700",
-        "COM_SE": "Tillfälligt farligt område ESD960 Laukkujärvi upprättas för UAS som flyger utom synhåll (BVLOS) med särskilda villkor samt tillfälligt restriktionsområde ESR961 Kirunavaara upprättas för flygverksamhet.",
-        "COM_EN": "Temporary danger area ESD960 Laukkujärvi established for UAS flying beyond visual line of sight (BVLOS) with special permission and temporary restricted area ESR961 Kirunavaara established for aviation operations.",
-        "URL": "https://aro.lfv.se/content/eaip/AIRAC%20AIP%20AMDT%207-2026_2026_11_26/eSUP/AIP%20SUP%20224-2026_2026_11_30/ES-SUP-en-GB.html",
-        "COORD": "",
-        "LOW_UOM": "",
-        "UP_UOM": "ft AMSL",
-        "name": "LAUKKUJÄRVI",
-        "type": "REQ_AUTHORIZATION",
-        "reason": [
-          "OTHER"
-        ],
-        "comment": "Tillfälligt farligt område ESD960 Laukkujärvi upprättas för UAS som flyger utom synhåll (BVLOS) med särskilda villkor samt tillfälligt restriktionsområde ESR961 Kirunavaara upprättas för flygverksamhet.",
-        "validFrom": "2026-11-30T07:00Z",
-        "validTo": "2026-12-11T17:00Z",
-        "layer": {
-          "lower": "GND",
-          "upper": "2900",
-          "uom": "ft AMSL",
-          "lowerReference": "AGL",
-          "upperReference": "AMSL"
-        }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "SUP.29",
+      "id": "SUP.26",
       "geometry": {
         "type": "MultiPolygon",
         "coordinates": [
@@ -2732,7 +2457,7 @@
     },
     {
       "type": "Feature",
-      "id": "SUP.30",
+      "id": "SUP.27",
       "geometry": {
         "type": "MultiPolygon",
         "coordinates": [
@@ -3293,7 +3018,7 @@
     },
     {
       "type": "Feature",
-      "id": "SUP.31",
+      "id": "SUP.28",
       "geometry": {
         "type": "MultiPolygon",
         "coordinates": [
@@ -3854,7 +3579,7 @@
     },
     {
       "type": "Feature",
-      "id": "SUP.32",
+      "id": "SUP.29",
       "geometry": {
         "type": "MultiPolygon",
         "coordinates": [
@@ -3943,7 +3668,7 @@
     },
     {
       "type": "Feature",
-      "id": "SUP.33",
+      "id": "SUP.30",
       "geometry": {
         "type": "MultiPolygon",
         "coordinates": [
@@ -4040,7 +3765,7 @@
     },
     {
       "type": "Feature",
-      "id": "SUP.34",
+      "id": "SUP.31",
       "geometry": {
         "type": "MultiPolygon",
         "coordinates": [
@@ -4161,7 +3886,7 @@
     },
     {
       "type": "Feature",
-      "id": "SUP.35",
+      "id": "SUP.32",
       "geometry": {
         "type": "MultiPolygon",
         "coordinates": [
@@ -4234,7 +3959,7 @@
     },
     {
       "type": "Feature",
-      "id": "SUP.36",
+      "id": "SUP.33",
       "geometry": {
         "type": "MultiPolygon",
         "coordinates": [
@@ -4311,7 +4036,7 @@
     },
     {
       "type": "Feature",
-      "id": "SUP.37",
+      "id": "SUP.34",
       "geometry": {
         "type": "MultiPolygon",
         "coordinates": [
@@ -4376,7 +4101,7 @@
     },
     {
       "type": "Feature",
-      "id": "SUP.38",
+      "id": "SUP.35",
       "geometry": {
         "type": "MultiPolygon",
         "coordinates": [
@@ -4437,7 +4162,7 @@
     },
     {
       "type": "Feature",
-      "id": "SUP.39",
+      "id": "SUP.36",
       "geometry": {
         "type": "MultiPolygon",
         "coordinates": [
@@ -4506,7 +4231,7 @@
     },
     {
       "type": "Feature",
-      "id": "SUP.40",
+      "id": "SUP.37",
       "geometry": {
         "type": "MultiPolygon",
         "coordinates": [
@@ -4571,7 +4296,7 @@
     },
     {
       "type": "Feature",
-      "id": "SUP.41",
+      "id": "SUP.38",
       "geometry": {
         "type": "MultiPolygon",
         "coordinates": [
@@ -4636,446 +4361,643 @@
     },
     {
       "type": "Feature",
-      "id": "NOTAM.17936",
+      "id": "SUP.39",
       "geometry": {
-        "type": "Polygon",
+        "type": "MultiPolygon",
         "coordinates": [
           [
             [
-              12.61667,
-              58.28365246
-            ],
-            [
-              12.63206683,
-              58.28389895
-            ],
-            [
-              12.64740702,
-              58.28463752
-            ],
-            [
-              12.66263415,
-              58.28586544
-            ],
-            [
-              12.67769217,
-              58.28757822
-            ],
-            [
-              12.69252565,
-              58.28976953
-            ],
-            [
-              12.70707997,
-              58.29243131
-            ],
-            [
-              12.72130148,
-              58.29555377
-            ],
-            [
-              12.73513773,
-              58.29912542
-            ],
-            [
-              12.74853764,
-              58.30313309
-            ],
-            [
-              12.7614517,
-              58.30756202
-            ],
-            [
-              12.77383213,
-              58.3123959
-            ],
-            [
-              12.78563306,
-              58.31761689
-            ],
-            [
-              12.79681069,
-              58.32320575
-            ],
-            [
-              12.80732349,
-              58.32914184
-            ],
-            [
-              12.8171323,
-              58.33540326
-            ],
-            [
-              12.8262005,
-              58.34196688
-            ],
-            [
-              12.83449418,
-              58.34880844
-            ],
-            [
-              12.8419822,
-              58.35590265
-            ],
-            [
-              12.84863636,
-              58.36322324
-            ],
-            [
-              12.85443151,
-              58.37074314
-            ],
-            [
-              12.85934563,
-              58.37843446
-            ],
-            [
-              12.86335993,
-              58.38626872
-            ],
-            [
-              12.8664589,
-              58.39421684
-            ],
-            [
-              12.86863043,
-              58.40224933
-            ],
-            [
-              12.86986581,
-              58.41033635
-            ],
-            [
-              12.87015982,
-              58.41844784
-            ],
-            [
-              12.8695107,
-              58.42655364
-            ],
-            [
-              12.86792023,
-              58.43462358
-            ],
-            [
-              12.86539368,
-              58.44262761
-            ],
-            [
-              12.86193984,
-              58.45053588
-            ],
-            [
-              12.85757097,
-              58.45831892
-            ],
-            [
-              12.85230277,
-              58.46594767
-            ],
-            [
-              12.84615434,
-              58.47339365
-            ],
-            [
-              12.8391481,
-              58.48062903
-            ],
-            [
-              12.83130973,
-              58.48762676
-            ],
-            [
-              12.82266808,
-              58.49436066
-            ],
-            [
-              12.81325503,
-              58.50080552
-            ],
-            [
-              12.80310543,
-              58.50693721
-            ],
-            [
-              12.79225694,
-              58.51273274
-            ],
-            [
-              12.78074991,
-              58.51817038
-            ],
-            [
-              12.76862721,
-              58.52322973
-            ],
-            [
-              12.75593408,
-              58.52789182
-            ],
-            [
-              12.74271796,
-              58.53213913
-            ],
-            [
-              12.72902831,
-              58.53595571
-            ],
-            [
-              12.71491641,
-              58.53932722
-            ],
-            [
-              12.70043521,
-              58.54224099
-            ],
-            [
-              12.68563905,
-              58.54468607
-            ],
-            [
-              12.67058351,
-              58.54665326
-            ],
-            [
-              12.65532518,
-              58.54813516
-            ],
-            [
-              12.63992143,
-              58.54912621
-            ],
-            [
-              12.62443021,
-              58.54962266
-            ],
-            [
-              12.60890979,
-              58.54962266
-            ],
-            [
-              12.59341857,
-              58.54912621
-            ],
-            [
-              12.57801482,
-              58.54813516
-            ],
-            [
-              12.56275649,
-              58.54665326
-            ],
-            [
-              12.54770095,
-              58.54468607
-            ],
-            [
-              12.53290479,
-              58.54224099
-            ],
-            [
-              12.51842359,
-              58.53932722
-            ],
-            [
-              12.50431169,
-              58.53595571
-            ],
-            [
-              12.49062204,
-              58.53213913
-            ],
-            [
-              12.47740592,
-              58.52789182
-            ],
-            [
-              12.46471279,
-              58.52322973
-            ],
-            [
-              12.45259009,
-              58.51817038
-            ],
-            [
-              12.44108306,
-              58.51273274
-            ],
-            [
-              12.43023457,
-              58.50693721
-            ],
-            [
-              12.42008497,
-              58.50080552
-            ],
-            [
-              12.41067192,
-              58.49436066
-            ],
-            [
-              12.40203027,
-              58.48762676
-            ],
-            [
-              12.3941919,
-              58.48062903
-            ],
-            [
-              12.38718566,
-              58.47339365
-            ],
-            [
-              12.38103723,
-              58.46594767
-            ],
-            [
-              12.37576903,
-              58.45831892
-            ],
-            [
-              12.37140016,
-              58.45053588
-            ],
-            [
-              12.36794632,
-              58.44262761
-            ],
-            [
-              12.36541977,
-              58.43462358
-            ],
-            [
-              12.3638293,
-              58.42655364
-            ],
-            [
-              12.36318018,
-              58.41844784
-            ],
-            [
-              12.36347419,
-              58.41033635
-            ],
-            [
-              12.36470957,
-              58.40224933
-            ],
-            [
-              12.3668811,
-              58.39421684
-            ],
-            [
-              12.36998007,
-              58.38626872
-            ],
-            [
-              12.37399437,
-              58.37843446
-            ],
-            [
-              12.37890849,
-              58.37074314
-            ],
-            [
-              12.38470364,
-              58.36322324
-            ],
-            [
-              12.3913578,
-              58.35590265
-            ],
-            [
-              12.39884582,
-              58.34880844
-            ],
-            [
-              12.4071395,
-              58.34196688
-            ],
-            [
-              12.4162077,
-              58.33540326
-            ],
-            [
-              12.42601651,
-              58.32914184
-            ],
-            [
-              12.43652931,
-              58.32320575
-            ],
-            [
-              12.44770694,
-              58.31761689
-            ],
-            [
-              12.45950787,
-              58.3123959
-            ],
-            [
-              12.4718883,
-              58.30756202
-            ],
-            [
-              12.48480236,
-              58.30313309
-            ],
-            [
-              12.49820227,
-              58.29912542
-            ],
-            [
-              12.51203852,
-              58.29555377
-            ],
-            [
-              12.52626003,
-              58.29243131
-            ],
-            [
-              12.54081435,
-              58.28976953
-            ],
-            [
-              12.55564783,
-              58.28757822
-            ],
-            [
-              12.57070585,
-              58.28586544
-            ],
-            [
-              12.58593298,
-              58.28463752
-            ],
-            [
-              12.60127317,
-              58.28389895
-            ],
-            [
-              12.61667,
-              58.28365246
+              [
+                20.26527778,
+                59.41027778
+              ],
+              [
+                20.5975,
+                59.22666667
+              ],
+              [
+                12.21277778,
+                56.41722222
+              ],
+              [
+                12.03472222,
+                56.64638889
+              ],
+              [
+                20.26527778,
+                59.41027778
+              ]
             ]
           ]
         ]
       },
-      "geometry_name": "GEOMETRY",
+      "geometry_name": "the_geom",
       "properties": {
-        "name": "NOTAM ESSA-B4056/26 (TEMPORARY)",
+        "NAME": "ARGUS",
+        "ID": "ESD309_2",
+        "DESIG": "ESD309",
+        "LOWER": "FL520",
+        "UPPER": "FL660",
+        "FROM": "2027-01-01T00:00Z",
+        "TO": "2027-12-31T23:59Z",
+        "SCHEDULE": "01 JAN 2027 – 31 DEC 2027",
+        "COM_SE": "Tillfälliga farliga områden ESD309 Argus och ESD311 Icarus upprättas för militär flygverksamhet.\nInformation om status på ESD309 Argus kan lämnas av Malmö ACC.\nInformation om status på ESD311 Icarus kan lämnas av Stockholm ACC.",
+        "COM_EN": "Temporary danger areas ESD309 Argus and ESD311 Icarus established for military aviation operations.\nInformation regarding status of ESD309 Argus can be obtained from Malmö ACC.",
+        "URL": "https://aro.lfv.se/content/eaip/AIRAC%20AIP%20AMDT%201-2027_2027_01_21/eSUP/AIP%20SUP%20247-2026_2027_01_01/ES-SUP-en-GB.html",
+        "COORD": "",
+        "LOW_UOM": "",
+        "UP_UOM": "",
+        "name": "ARGUS",
         "type": "REQ_AUTHORIZATION",
         "reason": [
           "OTHER"
         ],
-        "comment": "TEMPORARY RESTRICTED AREA ESR599 VANERSNAS IS ESTABLISHED FOR \nMILITARY AVIATION OPERATIONS. FLIGHT WITHIN THE AREA PROHIBITED FOR \nALL NON-PARTICIPATING AIRCRAFT. MILITARY FLIGHTS, POLICE, AMBULANCE \nAND LIFE-SAVING OPERATIONS, THE COAST GUARD, SEARCH AND RESCUE (SAR) \nOPERATIONS, AND RESCUE SERVICES IN ACCORDANCE WITH CIVIL PROTECTION \nACT (2003:778), ALL OF THEM WHEN ON MISSION, ARE EXEMPT FROM THE \nRESTRICTIONS AND MAY TRANSIT THE AREA UPON OBTAINING PERMISSION FROM \nSATENAS ATS, STALLBACKA ATS OR LANDVETTER ATS.AREA BOUNDED BY:\n583058N 0124050E - 582758N 0123750E - 582158N 0124450E - 581817N \n0123248E - 582231N 0122924E - 582412N 0122617E - 583058N 0124050E",
-        "validFrom": "2026-12-11T00:00:00Z",
-        "validTo": "2027-03-12T23:59:00Z",
+        "comment": "Tillfälliga farliga områden ESD309 Argus och ESD311 Icarus upprättas för militär flygverksamhet.\nInformation om status på ESD309 Argus kan lämnas av Malmö ACC.\nInformation om status på ESD311 Icarus kan lämnas av Stockholm ACC.",
+        "validFrom": "2027-01-01T00:00Z",
+        "validTo": "2027-12-31T23:59Z",
         "layer": {
-          "lower": "FL 0",
-          "upper": "FL 45",
-          "uom": "",
-          "lowerReference": "STD",
-          "upperReference": "STD"
+          "lower": "FL520",
+          "upper": "FL660",
+          "uom": "ft AMSL",
+          "lowerReference": "AGL",
+          "upperReference": "AMSL"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SUP.40",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                23.56833333,
+                67.15805556
+              ],
+              [
+                23.60583333,
+                67.13388889
+              ],
+              [
+                23.65472222,
+                67.10277778
+              ],
+              [
+                23.67472222,
+                67.06416667
+              ],
+              [
+                23.7575,
+                67.00611111
+              ],
+              [
+                23.81527778,
+                66.97916667
+              ],
+              [
+                23.85194444,
+                66.9575
+              ],
+              [
+                23.86694444,
+                66.91722222
+              ],
+              [
+                23.87361111,
+                66.91416667
+              ],
+              [
+                19.66222222,
+                65.08611111
+              ],
+              [
+                12.26666667,
+                62.1575
+              ],
+              [
+                12.29944444,
+                62.2675
+              ],
+              [
+                12.26222222,
+                62.31972222
+              ],
+              [
+                12.17166667,
+                62.44833333
+              ],
+              [
+                19.27972222,
+                65.27694444
+              ],
+              [
+                23.56833333,
+                67.15805556
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "NAME": "ICARUS",
+        "ID": "ESD311_2",
+        "DESIG": "ESD311",
+        "LOWER": "FL520",
+        "UPPER": "FL660",
+        "FROM": "2027-01-01T00:00Z",
+        "TO": "2027-12-31T23:59Z",
+        "SCHEDULE": "01 JAN 2027 – 31 DEC 2027",
+        "COM_SE": "Tillfälliga farliga områden ESD309 Argus och ESD311 Icarus upprättas för militär flygverksamhet.\nInformation om status på ESD309 Argus kan lämnas av Malmö ACC.\nInformation om status på ESD311 Icarus kan lämnas av Stockholm ACC.",
+        "COM_EN": "Temporary danger areas ESD309 Argus and ESD311 Icarus established for military aviation operations.\nInformation regarding status of ESD309 Argus can be obtained from Malmö ACC.",
+        "URL": "https://aro.lfv.se/content/eaip/AIRAC%20AIP%20AMDT%201-2027_2027_01_21/eSUP/AIP%20SUP%20247-2026_2027_01_01/ES-SUP-en-GB.html",
+        "COORD": "",
+        "LOW_UOM": "",
+        "UP_UOM": "",
+        "name": "ICARUS",
+        "type": "REQ_AUTHORIZATION",
+        "reason": [
+          "OTHER"
+        ],
+        "comment": "Tillfälliga farliga områden ESD309 Argus och ESD311 Icarus upprättas för militär flygverksamhet.\nInformation om status på ESD309 Argus kan lämnas av Malmö ACC.\nInformation om status på ESD311 Icarus kan lämnas av Stockholm ACC.",
+        "validFrom": "2027-01-01T00:00Z",
+        "validTo": "2027-12-31T23:59Z",
+        "layer": {
+          "lower": "FL520",
+          "upper": "FL660",
+          "uom": "ft AMSL",
+          "lowerReference": "AGL",
+          "upperReference": "AMSL"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SUP.41",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                12.68055556,
+                58.51611111
+              ],
+              [
+                12.63055556,
+                58.46611111
+              ],
+              [
+                12.74722222,
+                58.36611111
+              ],
+              [
+                12.54666667,
+                58.30472222
+              ],
+              [
+                12.49,
+                58.37527778
+              ],
+              [
+                12.43805556,
+                58.40333333
+              ],
+              [
+                12.68055556,
+                58.51611111
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "NAME": "VÄNERSNÄS",
+        "ID": "ESR599_1",
+        "DESIG": "ESR599",
+        "LOWER": "GND",
+        "UPPER": "4500",
+        "FROM": "2026-12-11T00:00Z",
+        "TO": "2027-03-12T23:59Z",
+        "SCHEDULE": "11 DEC 2026 – 12 MAR 2027",
+        "COM_SE": "Tillfälligt restriktionsområde ESR599 Vänersnäs upprättas för militär flygverksamhet.\nInom området gäller förbud mot all luftfart som inte ingår i verksamheten.",
+        "COM_EN": "Temporary restricted area ESR599 Vänersnäs established for military aviation operations.\nFlight within the area prohibited for all non-participating aircraft.",
+        "URL": "https://aro.lfv.se/content/eaip/AIRAC%20AIP%20AMDT%201-2027_2027_01_21/eSUP/AIP%20SUP%20248-2026_2026_12_17/ES-SUP-en-GB.html",
+        "COORD": "",
+        "LOW_UOM": "",
+        "UP_UOM": "ft AMSL",
+        "name": "VÄNERSNÄS",
+        "type": "REQ_AUTHORIZATION",
+        "reason": [
+          "OTHER"
+        ],
+        "comment": "Tillfälligt restriktionsområde ESR599 Vänersnäs upprättas för militär flygverksamhet.\nInom området gäller förbud mot all luftfart som inte ingår i verksamheten.",
+        "validFrom": "2026-12-11T00:00Z",
+        "validTo": "2027-03-12T23:59Z",
+        "layer": {
+          "lower": "GND",
+          "upper": "4500",
+          "uom": "ft AMSL",
+          "lowerReference": "AGL",
+          "upperReference": "AMSL"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SUP.42",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                16.31333333,
+                66.72444444
+              ],
+              [
+                16.50666667,
+                66.68083333
+              ],
+              [
+                19.40944444,
+                65.95638889
+              ],
+              [
+                19.41527778,
+                65.95055556
+              ],
+              [
+                19.51833333,
+                65.90833333
+              ],
+              [
+                20.17555556,
+                65.91527778
+              ],
+              [
+                21.3525,
+                65.79444444
+              ],
+              [
+                21.27194444,
+                65.2225
+              ],
+              [
+                20.74194444,
+                64.82194444
+              ],
+              [
+                20.67333333,
+                64.76916667
+              ],
+              [
+                20.29527778,
+                64.24861111
+              ],
+              [
+                19.29722222,
+                63.78166667
+              ],
+              [
+                19.13916667,
+                63.70583333
+              ],
+              [
+                18.40472222,
+                63.13472222
+              ],
+              [
+                17.5625,
+                62.44555556
+              ],
+              [
+                15.97444444,
+                62.81583333
+              ],
+              [
+                14.1075,
+                63.21527778
+              ],
+              [
+                12.45694444,
+                63.39555556
+              ],
+              [
+                12.76111111,
+                63.94944444
+              ],
+              [
+                14.05444444,
+                63.95027778
+              ],
+              [
+                14.26722222,
+                64.175
+              ],
+              [
+                14.1775,
+                64.70027778
+              ],
+              [
+                15.20694444,
+                65.94527778
+              ],
+              [
+                15.73138889,
+                66.08805556
+              ],
+              [
+                16.31333333,
+                66.72444444
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "NAME": "GRIMLOCK FBZ",
+        "ID": "ESR302Z_1",
+        "DESIG": "ESR302Z",
+        "LOWER": "FL115",
+        "UPPER": "FL510",
+        "FROM": "2027-02-17T09:30Z",
+        "TO": "2027-02-18T12:30Z",
+        "SCHEDULE": "17 – 18 FEB 0930 – 1230",
+        "COM_SE": "Tillfälligt restriktionsområde ESR302 Grimlock upprättas för militär flygverksamhet.\nInom området gäller förbud mot all luftfart som inte ingår i verksamheten.",
+        "COM_EN": "Temporary restricted area ESR302 Grimlock established for military aviation operations.\nFlight within the areas prohibited for all non-participating aircraft.",
+        "URL": "https://aro.lfv.se/content/eaip/AIRAC%20AIP%20AMDT%201-2027_2027_01_21/eSUP/AIP%20SUP%20246-2026_2027_02_17/ES-SUP-en-GB.html",
+        "COORD": "",
+        "LOW_UOM": "",
+        "UP_UOM": "",
+        "name": "GRIMLOCK FBZ",
+        "type": "REQ_AUTHORIZATION",
+        "reason": [
+          "OTHER"
+        ],
+        "comment": "Tillfälligt restriktionsområde ESR302 Grimlock upprättas för militär flygverksamhet.\nInom området gäller förbud mot all luftfart som inte ingår i verksamheten.",
+        "validFrom": "2027-02-17T09:30Z",
+        "validTo": "2027-02-18T12:30Z",
+        "layer": {
+          "lower": "FL115",
+          "upper": "FL510",
+          "uom": "ft AMSL",
+          "lowerReference": "AGL",
+          "upperReference": "AMSL"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SUP.43",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                16.38111111,
+                66.65305556
+              ],
+              [
+                16.48972222,
+                66.62694444
+              ],
+              [
+                19.31083333,
+                65.92305556
+              ],
+              [
+                19.31138889,
+                65.9225
+              ],
+              [
+                19.46916667,
+                65.85777778
+              ],
+              [
+                20.16222222,
+                65.86527778
+              ],
+              [
+                21.22555556,
+                65.75638889
+              ],
+              [
+                21.155,
+                65.23694444
+              ],
+              [
+                20.63944444,
+                64.84611111
+              ],
+              [
+                20.56555556,
+                64.78888889
+              ],
+              [
+                20.19361111,
+                64.27444444
+              ],
+              [
+                19.21444444,
+                63.81555556
+              ],
+              [
+                19.04805556,
+                63.73555556
+              ],
+              [
+                18.30888889,
+                63.15944444
+              ],
+              [
+                17.51888889,
+                62.51222222
+              ],
+              [
+                16.0225,
+                62.86055556
+              ],
+              [
+                14.14444444,
+                63.2625
+              ],
+              [
+                12.59166667,
+                63.43277778
+              ],
+              [
+                12.85,
+                63.9
+              ],
+              [
+                14.13,
+                63.9
+              ],
+              [
+                14.38305556,
+                64.16666667
+              ],
+              [
+                14.29527778,
+                64.69388889
+              ],
+              [
+                15.30833333,
+                65.91305556
+              ],
+              [
+                15.83305556,
+                66.05555556
+              ],
+              [
+                16.38111111,
+                66.65305556
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "NAME": "GRIMLOCK ( AMC Manageable Area )",
+        "ID": "ESR302_1",
+        "DESIG": "ESR302",
+        "LOWER": "FL115",
+        "UPPER": "FL510",
+        "FROM": "2027-02-17T09:30Z",
+        "TO": "2027-02-18T12:30Z",
+        "SCHEDULE": "17 – 18 FEB 0930 – 1230",
+        "COM_SE": "Tillfälligt restriktionsområde ESR302 Grimlock upprättas för militär flygverksamhet.\nInom området gäller förbud mot all luftfart som inte ingår i verksamheten.",
+        "COM_EN": "Temporary restricted area ESR302 Grimlock established for military aviation operations.\nFlight within the areas prohibited for all non-participating aircraft.",
+        "URL": "https://aro.lfv.se/content/eaip/AIRAC%20AIP%20AMDT%201-2027_2027_01_21/eSUP/AIP%20SUP%20246-2026_2027_02_17/ES-SUP-en-GB.html",
+        "COORD": "",
+        "LOW_UOM": "",
+        "UP_UOM": "",
+        "name": "GRIMLOCK ( AMC Manageable Area )",
+        "type": "REQ_AUTHORIZATION",
+        "reason": [
+          "OTHER"
+        ],
+        "comment": "Tillfälligt restriktionsområde ESR302 Grimlock upprättas för militär flygverksamhet.\nInom området gäller förbud mot all luftfart som inte ingår i verksamheten.",
+        "validFrom": "2027-02-17T09:30Z",
+        "validTo": "2027-02-18T12:30Z",
+        "layer": {
+          "lower": "FL115",
+          "upper": "FL510",
+          "uom": "ft AMSL",
+          "lowerReference": "AGL",
+          "upperReference": "AMSL"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SUP.44",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                17.64666667,
+                59.22944444
+              ],
+              [
+                17.65916667,
+                59.22305556
+              ],
+              [
+                17.68222222,
+                59.20527778
+              ],
+              [
+                17.7,
+                59.17888889
+              ],
+              [
+                17.68638889,
+                59.18083333
+              ],
+              [
+                17.67833333,
+                59.18055556
+              ],
+              [
+                17.66583333,
+                59.17861111
+              ],
+              [
+                17.655,
+                59.17444444
+              ],
+              [
+                17.64944444,
+                59.16805556
+              ],
+              [
+                17.64833333,
+                59.16472222
+              ],
+              [
+                17.60361111,
+                59.16638889
+              ],
+              [
+                17.59361111,
+                59.17472222
+              ],
+              [
+                17.54861111,
+                59.18472222
+              ],
+              [
+                17.58083333,
+                59.21722222
+              ],
+              [
+                17.64666667,
+                59.22944444
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "NAME": "SÖDERTÄLJE",
+        "ID": "ESD624_1",
+        "DESIG": "ESD624",
+        "LOWER": "260",
+        "UPPER": "800",
+        "FROM": "2026-10-19T00:00Z",
+        "TO": "2027-05-31T23:59Z",
+        "SCHEDULE": "19 OCT 2026 – 31 MAY 2027",
+        "COM_SE": "Tillfälligt farligt område ESD624 Södertälje upprättas för polisiär UAS-verksamhet utom synhåll (BVLOS) med särskilda villkor.\nUAS är utrustad med ADS-B IN och flyger upp till 400 ft AGL.",
+        "COM_EN": "Temporary danger area ESD624 Södertälje established for police UAS operations beyond visual line of sight (BVLOS) with special permission.\nUAS is equipped with ADS-B IN and operates at altitudes up to 400 ft AGL.",
+        "URL": "https://aro.lfv.se/content/eaip/AIRAC%20AIP%20AMDT%201-2027_2027_01_21/eSUP/AIP%20SUP%20245-2026_2026_12_17/ES-SUP-en-GB.html",
+        "COORD": "",
+        "LOW_UOM": "ft SFC",
+        "UP_UOM": "ft AMSL",
+        "name": "SÖDERTÄLJE",
+        "type": "REQ_AUTHORIZATION",
+        "reason": [
+          "OTHER"
+        ],
+        "comment": "Tillfälligt farligt område ESD624 Södertälje upprättas för polisiär UAS-verksamhet utom synhåll (BVLOS) med särskilda villkor.\nUAS är utrustad med ADS-B IN och flyger upp till 400 ft AGL.",
+        "validFrom": "2026-10-19T00:00Z",
+        "validTo": "2027-05-31T23:59Z",
+        "layer": {
+          "lower": "260",
+          "upper": "800",
+          "uom": "ft AMSL",
+          "lowerReference": "AGL",
+          "upperReference": "AMSL"
         }
       }
     },
